@@ -15,3 +15,19 @@
 解决：https://github.com/facebook/react-native/blob/0.55-stable/Libraries/Utilities/mergeFast.js
 
 0.56已经删掉了这个文件
+
+
+问题：.overrides is not allowed in preset options
+
+解决：https://stackoverflow.com/questions/51668553/babel-preset-react-native-and-higher-order-components
+和babel版本有关
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
