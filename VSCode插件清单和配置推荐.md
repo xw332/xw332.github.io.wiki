@@ -4,11 +4,13 @@
 
 * [React Native - Full Pack](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
 
-* [Git History](https://blog.csdn.net/xiasohuai/article/details/88195949)
-
 * [GitLens](https://www.jianshu.com/p/a91cb8a2e55d)
 
+* [Git History](https://blog.csdn.net/xiasohuai/article/details/88195949)
+
 * live Server
+
+* editorconfig
 
 * Document This
 
@@ -80,3 +82,6 @@
   "jsDocCompletion.enabled": false,
 }
 ```
+
+扩展链接：
+https://github.com/xw332/xw332.github.io/wiki/前端开发工具箱
