@@ -54,12 +54,13 @@ module.exports = {
   },
   env: {
     es6: true,
-    browser: true,
     commonjs: true,
+    browser: true,
+    jest: true,
   },
   // 2error，1warn，0ok
   rules: {
-    indent: [1, 2], // 间隔空格，自动处理
+    // indent: [1, 2], // 间隔空格，自动处理
     quotes: [1, 'single'], // 单引号，自动处理
     semi: 0, // 分号，自动处理
     'space-infix-ops': 1, // 赋值等号两边的空格，自动处理
