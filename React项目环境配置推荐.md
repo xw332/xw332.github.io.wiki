@@ -69,13 +69,14 @@ module.exports = {
     'spaced-comment': 1, // 评论加空格，自动处理
     'generator-star-spacing': 1, // 生成器的*空格，自动处理
     'max-len': [1, { code: 120, ignoreUrls: true, ignoreComments: true }], // 单行最多内容，调试警告
-    camelcase: 1, // 变量驼峰，调试警告
-    'no-nested-ternary': 1, // 嵌套三元表达式，调试警告
-    'no-shadow': 1, // 重复声明变量，调试警告
+    'no-unused-vars': 1, // 定义但未使用的变量，调试警告
     'no-unreachable': 1, // 存在未执行代码，调试警告
+    'no-shadow': 1, // 重复声明变量，调试警告
+    'no-nested-ternary': 1, // 嵌套三元表达式，调试警告
     'consistent-return': 1, // 函数所有分支都有一致return，调试警告
     'class-methods-use-this': 1, // 成员函数必须使用this，调试警告
     'max-classes-per-file': [1, 3], // 一个文件内的class数量，调试警告
+    camelcase: 1, // 变量驼峰，调试警告
     'jsx-quotes': 2, // html的属性使用双引号，自动处理
     'react/jsx-indent': [2, 2], // 间隔空格，自动处理
     'react/jsx-indent-props': [2, 2], // 间隔空格，自动处理
