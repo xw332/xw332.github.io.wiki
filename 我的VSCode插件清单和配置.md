@@ -1,17 +1,18 @@
-// 我的插件清单
+// 我的编辑器插件
 
-Chinese (Simplified) Language Pack for Visual Studio Code
+* Chinese (Simplified) Language Pack for Visual Studio Code
 
-[React Native - Full Pack](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
+* [React Native - Full Pack](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
 
-[Git History](https://blog.csdn.net/xiasohuai/article/details/88195949)
+* [Git History](https://blog.csdn.net/xiasohuai/article/details/88195949)
 
-[GitLens](https://www.jianshu.com/p/a91cb8a2e55d)
+* [GitLens](https://www.jianshu.com/p/a91cb8a2e55d)
 
-live Server
+* live Server
 
-Document This
+* Document This
 
+// 我的编辑器配置
 ```js
 // setting.json
 {
