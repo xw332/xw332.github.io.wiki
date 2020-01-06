@@ -20,6 +20,7 @@
 问题：.overrides is not allowed in preset options
 
 解决：https://stackoverflow.com/questions/51668553/babel-preset-react-native-and-higher-order-components
+
 和babel版本有关
 
 
