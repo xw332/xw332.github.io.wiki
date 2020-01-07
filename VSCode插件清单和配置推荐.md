@@ -26,6 +26,10 @@
   "search.smartCase": true,
   // 搜索文件点击确定后，新tab打开页面，不覆盖当前页面
   "workbench.editor.enablePreviewFromQuickOpen": false,
+  // 显示代码片段提示，并置于顶层
+  "emmet.showSuggestionsAsSnippets": true,
+  "editor.snippetSuggestions": "top",
+  "editor.tabCompletion": "on",
   // 窗口title显示文件路径${appName}
   "window.title": "${dirty}${activeEditorShort}${separator}${folderPath}${separator}${activeEditorLong}${separator}",
   "javascript.updateImportsOnFileMove.enabled": "always",
@@ -85,3 +89,4 @@
 
 扩展链接：
 https://github.com/xw332/xw332.github.io/wiki/前端开发工具箱
+https://github.com/saysmy/vscode-settings
