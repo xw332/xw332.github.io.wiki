@@ -8,6 +8,10 @@ webpack.optimize.CommonsChunkPlugin
 tree-shaking
 缓存
 
+* [html-webpack-plugin：处理html模版](https://www.npmjs.com/package/html-webpack-plugin)
+
+* [html-withimg-loader：处理html模版中的img标签](https://www.npmjs.com/package/html-withimg-loader)
+
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
 
 Tree Shaking介绍：
@@ -21,67 +25,158 @@ https://www.jianshu.com/p/3bde54807f91
 ```js
 // webpack.common.js
 const path = require('path');
-const webpack = require('webpack');
-const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const MiniCssExtractPlugin = require('mini-css-extract-plugin');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
+const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const loadMinified = require('./load-minified');
+const buildlList = require('./buildlList');
+
+function resolve(dir) {
+  return path.resolve(__dirname, '..', dir);
+}
+
+const devMode = process.env.NODE_ENV !== 'production';
+
+const entry = {};
+const plugins = [
+  new CleanWebpackPlugin(),
+  new CopyWebpackPlugin([
+    { from: 'dev/public/favicon.ico', to: '../html' },
+  ]),
+  // new webpack.DllReferencePlugin({
+  //   manifest: require('../dll/vendors-manifest.json'),
+  // }),
+  new MiniCssExtractPlugin({
+    filename: devMode ? '[name].css' : '[name].css', // [hash]
+    chunkFilename: devMode ? '[id].css' : '../style/[name].css', // [chunkhash:8]
+  }),
+];
+buildlList.forEach(function(item) {
+  entry[item] = `./dev/${item}/js/index`;
+  plugins.push(
+    new HtmlWebpackPlugin({
+      hash: true, // 给内嵌js和css加hash
+      chunks: [item],
+      filename: `../html/${item}.html`,
+      template: `html-withimg-loader?min=false!./dev/${item}/index.html`,
+      serviceWorkerLoader: `<script>${loadMinified(path.resolve(__dirname, 'service-worker-prod.js'))}</script>`,
+      minify: {
+        collapseWhitespace: true,
+        removeComments: true,
+        removeAttributeQuotes: true, // TODO:
+        removeRedundantAttributes: true,
+        removeScriptTypeAttributes: true,
+        removeStyleLinkTypeAttributes: true,
+        minifyCSS: true,
+        minifyJS: true,
+      },
+    })
+  );
+});
 
 module.exports = {
-  entry: {
-    index: path.resolve(__dirname, '..', 'src/index'),
-  },
+  entry,
   output: {
-    filename: '[name].[contenthash:8].js',
-    path: path.resolve(__dirname, '..', 'dist'),
+    path: resolve('src/static/public/js'),
+    filename: '[name].[chunkhash:8].js',
   },
   resolve: {
-    extensions: ['.js', '.json', '.jsx'],
+    extensions: ['.js', '.json'],
     alias: {
-      '@': path.resolve(__dirname, '..', 'src'),
+      '@': resolve('dev/public'),
+      '@style': resolve('dev/public/style'),
+      '@img': resolve('dev/public/img'),
     },
   },
+  plugins,
   module: {
     rules: [
       {
-        test: /\.(js|jsx)$/,
-        include: path.resolve(__dirname, '..', 'src'),
-        use: 'babel-loader',
-      },
-      {
-        test: /\.(css|less)$/,
-        include: path.resolve(__dirname, '..', 'src'),
+        test: /\.js$/,
+        include: resolve('dev'),
+        exclude: /node_modules/,
         use: [
-          { loader: 'style-loader' },
           {
-            loader: 'css-loader',
+            loader: 'babel-loader',
             options: {
-              modules: true,
+              presets: ['@babel/preset-env'],
+              plugins: ['@babel/transform-runtime'],
             },
           },
-          { loader: 'less-loader' },
         ],
       },
       {
-        test: /\.(png|svg|jpg|gif)$/,
-        include: path.resolve(__dirname, '..', 'src'),
-        use: ['file-loader'],
+        test: /\.(css|less)$/,
+        include: resolve('dev'),
+        exclude: /node_modules/,
+        use: [
+          {
+            loader: MiniCssExtractPlugin.loader,
+            options: {
+              hmr: devMode,
+            },
+          },
+          'css-loader',
+          'less-loader',
+        ],
       },
       {
-        test: /\.(woff|woff2|eot|ttf|otf)$/,
-        include: path.resolve(__dirname, '..', 'src'),
-        use: ['file-loader'],
+        test: /\.(png|gif)$/,
+        include: resolve('dev'),
+        exclude: /node_modules/,
+        use: [
+          {
+            loader: 'url-loader',
+            options: {
+              name() {
+                if (devMode) return '[path][name].[ext]';
+                return '[name].[contenthash:8].[ext]';
+              },
+              outputPath: (name, resourcePath, context) => {
+                const relativePath = path.relative(`${context}/dev`, resourcePath);
+                const [pathName] = relativePath.match(/^[^/]+/);
+                return `../img/${pathName}/${name}`;
+              },
+              // publicPath: '../img',
+              esModule: false,
+              limit: 10000,
+              quality: 85,
+            },
+          },
+        ],
+      },
+      {
+        test: /\.(jpe?g|svg|woff|woff2|eot|ttf|otf)$/,
+        include: resolve('dev'),
+        exclude: /node_modules/,
+        use: [
+          {
+            loader: 'file-loader',
+            options: {
+              name() {
+                if (devMode) return '[path][name].[ext]';
+                return '[name].[contenthash:8].[ext]';
+              },
+              outputPath: (name, resourcePath, context) => {
+                const relativePath = path.relative(`${context}/dev`, resourcePath);
+                const [pathName] = relativePath.match(/^[^/]+/);
+                if (/\.(jpe?g|svg)$/.test(name)) {
+                  return `../img/${pathName}/${name}`;
+                }
+                return `../icon/${pathName}/${name}`;
+              },
+              // publicPath: '../icon',
+              esModule: false,
+              quality: 85,
+            },
+          },
+        ],
       },
     ],
   },
-  plugins: [
-    new CleanWebpackPlugin(),
-    new webpack.DllReferencePlugin({
-      manifest: require('../dll/vendors-manifest.json'),
-    }),
-    new CopyWebpackPlugin([
-      { from: 'dll/vendors.dll.js', to: '' },
-    ]),
-  ],
 };
+
 ```
 ```js
 // webpack.dll.js
@@ -101,7 +196,6 @@ module.exports = {
       'react-helmet',
       'i18next',
       'react-i18next',
-      'antd',
     ],
   },
   output: {
@@ -120,29 +214,24 @@ module.exports = {
 ```
 ```js
 // webpack.prod.js
-const path = require('path');
 const merge = require('webpack-merge');
 const WorkboxPlugin = require('workbox-webpack-plugin');
-const HtmlWebpackPlugin = require('html-webpack-plugin');
-const loadMinified = require('./load-minified');
+const OptimizeCSSAssetsPlugin = require('optimize-css-assets-webpack-plugin');
 const common = require('./webpack.common');
-const workbox = require('./workbox');
 
 module.exports = merge(common, {
   plugins: [
-    new WorkboxPlugin.GenerateSW(workbox),
-    new HtmlWebpackPlugin({
-      template: './src/index.html',
-      inject: true,
-      minify: {
-        removeComments: true,
-        collapseWhitespace: true,
-        removeAttributeQuotes: true,
-      },
-      serviceWorkerLoader: `<script>${loadMinified(path.resolve(__dirname, 'service-worker-prod.js'))}</script>`,
+    new WorkboxPlugin.GenerateSW({
+      cacheId: 'h5-home',
+      importWorkboxFrom: 'local',
+      swDest: 'service-worker.js',
+      clientsClaim: true,
+      skipWaiting: true,
+      exclude: [/\.html$/],
     }),
   ],
   optimization: {
+    minimizer: [new OptimizeCSSAssetsPlugin({})],
     moduleIds: 'hashed',
     runtimeChunk: 'single',
     splitChunks: {
@@ -160,3 +249,27 @@ module.exports = merge(common, {
   },
 });
 ```
+```js
+// webpack.dev.js
+const path = require('path');
+const merge = require('webpack-merge');
+const common = require('./webpack.common');
+
+function resolve(dir) {
+  return path.resolve(__dirname, '..', dir);
+}
+
+module.exports = merge(common, {
+  devtool: 'inline-source-map',
+  devServer: {
+    contentBase: resolve('src/static/public'),
+  },
+  optimization: {
+    usedExports: true,
+  },
+});
+```
+
+遗留问题：
+
+- html和css在引用同一个小图时，会以重复的base64代码包含在各自的文件里
