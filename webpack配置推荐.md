@@ -3,10 +3,15 @@
 * [webpack 中文起步指南](https://www.webpackjs.com/guides/getting-started/)
 
 中文网的部分配置已经失效，可以参考英文官网：
+
 clean-webpack-plugin
+
 webpack.optimize.CommonsChunkPlugin
+
 tree-shaking
+
 缓存
+
 
 * [html-webpack-plugin：处理html模版](https://www.npmjs.com/package/html-webpack-plugin)
 
