@@ -1,5 +1,9 @@
 * [eslint规则中文开发手册](https://cloud.tencent.com/developer/chapter/12618)
 
+* [腾讯eslint配置](https://www.npmjs.com/package/eslint-config-alloy)
+
+* [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+
 * [VSCode插件清单和配置推荐](https://github.com/xw332/xw332.github.io/wiki/VSCode插件清单和配置推荐)
 
 我的package配置
