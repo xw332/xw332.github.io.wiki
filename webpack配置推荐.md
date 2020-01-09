@@ -14,6 +14,8 @@ tree-shaking
 
 ##### 扩展链接：
 
+* [webpack 最佳配置指北](https://blog.csdn.net/lunahaijiao/article/details/103825889)
+
 * [html-webpack-plugin：处理html模版](https://www.npmjs.com/package/html-webpack-plugin)
 
 * [html-withimg-loader：处理html模版中的img标签](https://www.npmjs.com/package/html-withimg-loader)
@@ -22,66 +24,80 @@ tree-shaking
 
 * [使用require方式打包html中的图片](https://www.cnblogs.com/zjfblog/p/11242245.html)
 
-* [webpack图片处理汇总](https://www.jianshu.com/p/7ac68719bac5)
+* [图片压缩：imagemin-webpack-plugin](https://www.npmjs.com/package/imagemin-webpack-plugin)
 
 * [多页项目的webpack配置](https://blog.csdn.net/logan_LG/article/details/81110577)
 
+* [包加载优化：Tree Shaking](https://www.cnblogs.com/wzcsqaws/p/11571945.html)
+
+* [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
+
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
 
-Tree Shaking介绍：
+* [使用 happypack 提升 Webpack 项目构建速度](https://blog.csdn.net/zgd826237710/article/details/88172290)
 
-https://www.cnblogs.com/wzcsqaws/p/11571945.html
+* [babel-preset-env使用指南](https://www.cnblogs.com/chyingp/p/understanding-babel-preset-env.html)
 
-https://www.jianshu.com/p/3bde54807f91
+* [Webpack-IE低版本兼容指南](https://www.cnblogs.com/godghdai/p/7657716.html)
+
+* [browserslist 目标浏览器配置表](https://juejin.im/post/5c1b6e50e51d45745728e878)
+
+* [百度统计：浏览器市场份额](https://tongji.baidu.com/research/site)
+
 
 遗留问题：
 
 - html和css在引用同一个小图时，会以重复的base64代码包含在各自的文件里（考虑这类图片单独文件夹并保持链接形式）
 - html-withimg-loader不支持ejs，会导致html-webpack-plugin解析变量失败（考虑通过require方式引入图片）
+- image-webpack-loader做图片压缩，build失败，需要用cnpm的源重新安装一遍就能成功。另外默认的压缩比例，居然让图片变大，放弃。
 
 
 我的webpack-demo配置
 ```js
 // package.json
 {
+  "private": true,
   "scripts": {
-    "clean": "rm -rf ./src/static/public",
-    "dev": "webpack-dev-server --inline --progress --mode development --config config/webpack.dev.js",
-    "build:dev": "npm run clean && webpack --mode development --config config/webpack.dev.js",
-    "build:dll": "npm run clean && webpack --mode production --config config/webpack.dll.js",
-    "build": "npm run clean && NODE_ENV=production webpack --mode production --config config/webpack.prod.js",
+    "dev": "webpack-dev-server --inline --progress --config config/webpack.dev.js",
+    "build:dev": "webpack --config config/webpack.dev.js",
+    "build": "NODE_ENV=production webpack --config config/webpack.prod.js",
     "lint": "eslint --ext .js --cache --fix dev config",
-    "precommit": "npm run lint && npm run build"
+    "precommit": "npm run lint && npm run build",
+    "browserslist": "browserslist"
   },
   "dependencies": {
-    "@babel/runtime": "^7.7.7"
+    "@babel/runtime": "^7.7.7",
+    "axios": "^0.19.0",
+    "mockjs": "^1.1.0",
+    "mockjs-fetch": "^1.0.3",
+    "query-string": "^6.9.0"
   },
   "devDependencies": {
     "@babel/core": "^7.7.7",
-    "@babel/plugin-syntax-dynamic-import": "^7.7.4",
     "@babel/plugin-transform-runtime": "^7.7.6",
     "@babel/preset-env": "^7.7.7",
     "@babel/runtime-corejs3": "^7.7.7",
+    "autoprefixer": "^9.7.3",
     "babel-eslint": "^11.0.0-beta.2",
     "babel-loader": "^8.0.6",
-    "babel-plugin-transform-remove-console": "^6.9.4",
     "clean-webpack-plugin": "^3.0.0",
     "copy-webpack-plugin": "^5.1.1",
     "css-loader": "^3.4.1",
+    "cssnano": "^4.1.10",
     "eslint": "^6.8.0",
     "eslint-config-prettier": "^6.9.0",
     "eslint-friendly-formatter": "^4.0.1",
     "eslint-plugin-babel": "^5.3.0",
     "eslint-plugin-import": "^2.19.1",
     "eslint-plugin-prettier": "^3.1.2",
-    "extract-text-webpack-plugin": "^3.0.2",
     "file-loader": "^5.0.2",
+    "glob": "^7.1.6",
+    "happypack": "^5.0.1",
     "html-webpack-plugin": "^4.0.0-beta.11",
     "html-withimg-loader": "^0.1.16",
     "less": "^3.10.3",
     "less-loader": "^5.0.0",
     "mini-css-extract-plugin": "^0.9.0",
-    "optimize-css-assets-webpack-plugin": "^5.0.3",
     "postcss-loader": "^3.0.0",
     "prettier": "^1.19.1",
     "style-loader": "^1.1.2",
@@ -93,76 +109,112 @@ https://www.jianshu.com/p/3bde54807f91
     "webpack-merge": "^4.2.2",
     "workbox-webpack-plugin": "^4.3.1"
   },
-  "sideEffects": true
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 8",
+    "Android >= 4.0"
+  ]
 }
 ```
 ```js
 // webpack.common.js
 const path = require('path');
+const glob = require('glob');
 const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 const CopyWebpackPlugin = require('copy-webpack-plugin');
 const { CleanWebpackPlugin } = require('clean-webpack-plugin');
+const HappyPack = require('happypack');
 const loadMinified = require('./load-minified');
-const buildlList = require('./buildlList');
+const autoprefixer = require('autoprefixer');
 
 function resolve(dir) {
   return path.resolve(__dirname, '..', dir);
 }
 
+const pathSrc = 'dev/public';
+const pathDist = 'src/static/public';
 const devMode = process.env.NODE_ENV !== 'production';
 
-const entry = {};
-const plugins = [
-  new CleanWebpackPlugin(),
-  new CopyWebpackPlugin([
-    { from: 'dev/public/favicon.ico', to: '../html' },
-  ]),
-  // new webpack.DllReferencePlugin({
-  //   manifest: require('../dll/vendors-manifest.json'),
-  // }),
-  new MiniCssExtractPlugin({
-    filename: devMode ? '../style/[name].css' : '../style/[name].[hash].css',
-    chunkFilename: devMode ? '../style/[id].css' : '../style/[name].[chunkhash:8].css',
-  }),
-];
-buildlList.forEach(function(item) {
-  entry[item] = `./dev/${item}/js/index`;
-  plugins.push(
-    new HtmlWebpackPlugin({
-      hash: devMode,
-      chunks: [item],
-      filename: `../html/${item}.html`,
-      template: `html-withimg-loader?min=false!./dev/${item}/index.html`,
-      serviceWorkerLoader: `<script>${loadMinified(path.resolve(__dirname, 'service-worker-prod.js'))}</script>`,
-      minify: devMode
-        ? false
-        : {
-            collapseWhitespace: true,
-            removeComments: true,
-            removeAttributeQuotes: true, // TODO:
-            removeRedundantAttributes: true,
-            removeScriptTypeAttributes: true,
-            removeStyleLinkTypeAttributes: true,
-            minifyCSS: true,
-            minifyJS: true,
+let entry = {};
+let plugins = [];
+function makeEntry() {
+  entry = glob.sync('./dev/**/js/index.js').reduce((map, relativePath) => {
+    const chunk = relativePath.match(/^\.\/dev\/([^/]+)/)[1];
+    map[chunk] = relativePath;
+    return map;
+  }, {});
+  plugins = [
+    new CleanWebpackPlugin({
+      cleanOnceBeforeBuildPatterns: [resolve(pathDist)],
+    }),
+    new CopyWebpackPlugin([
+      { from: `${pathSrc}/favicon.ico`, to: '../html' },
+    ]),
+    // new webpack.DllReferencePlugin({
+    //   manifest: require('../dll/vendors-manifest.json'),
+    // }),
+    new MiniCssExtractPlugin({
+      filename: devMode ? '../style/[name].css' : '../style/[name].[chunkhash:8].css',
+      chunkFilename: devMode ? '../style/[name].css' : '../style/[name].[chunkhash:8].css',
+    }),
+    new HappyPack({
+      id: 'js',
+      loaders: [
+        {
+          loader: 'babel-loader',
+          options: {
+            presets: ['@babel/preset-env'],
+            plugins: ['@babel/transform-runtime'],
+            cacheDirectory: true,
+            cacheCompression: true,
+            compact: true,
           },
-    })
-  );
-});
+        },
+      ],
+    }),
+  ];
+  Object.keys(entry).forEach(function(chunk) {
+    plugins.push(
+      new HtmlWebpackPlugin({
+        hash: devMode, // 内嵌js和css加hash
+        chunks: [chunk],
+        filename: `../html/${chunk}.html`,
+        template: `html-withimg-loader?min=false!./dev/${chunk}/index.html`,
+        serviceWorkerLoader: `<script>${loadMinified(path.resolve(__dirname, 'service-worker-prod.js'))}</script>`,
+        minify: devMode
+          ? false
+          : {
+              collapseWhitespace: true,
+              removeComments: true,
+              // removeAttributeQuotes: true,
+              removeRedundantAttributes: true,
+              removeScriptTypeAttributes: true,
+              removeStyleLinkTypeAttributes: true,
+              minifyCSS: true,
+              minifyJS: true,
+            },
+      })
+    );
+  });
+}
+makeEntry();
 
 module.exports = {
   entry,
   output: {
-    path: resolve('src/static/public/js'),
+    path: resolve(`${pathDist}/js`),
     filename: '[name].[chunkhash:8].js',
+    chunkFilename: '../js/[name].[chunkhash:8].js',
+    // publicPath: '/',
   },
   resolve: {
     extensions: ['.js', '.json'],
     alias: {
-      '@': resolve('dev/public'),
-      '@style': resolve('dev/public/style'),
-      '@img': resolve('dev/public/img'),
+      '@': resolve(pathSrc),
+      '@style': resolve(`${pathSrc}/style`),
+      '@img': resolve(`${pathSrc}/img`),
     },
   },
   plugins,
@@ -172,15 +224,7 @@ module.exports = {
         test: /\.js$/,
         include: resolve('dev'),
         exclude: /node_modules/,
-        use: [
-          {
-            loader: 'babel-loader',
-            options: {
-              presets: ['@babel/preset-env'],
-              plugins: ['@babel/transform-runtime'],
-            },
-          },
-        ],
+        use: ['happypack/loader?id=js'],
       },
       {
         test: /\.(css|less)$/,
@@ -194,11 +238,17 @@ module.exports = {
             },
           },
           'css-loader',
+          {
+            loader: 'postcss-loader',
+            options: {
+              plugins: () => [autoprefixer()],
+            },
+          },
           'less-loader',
         ],
       },
       {
-        test: /\.(png|gif)$/,
+        test: /\.(png|gif|jpe?g|svg)$/,
         include: resolve('dev'),
         exclude: /node_modules/,
         use: [
@@ -206,24 +256,26 @@ module.exports = {
             loader: 'url-loader',
             options: {
               name() {
+                // 保持和开发目录一致
                 if (devMode) return '[path][name].[ext]';
                 return '[name].[contenthash:8].[ext]';
               },
-              outputPath: (name, resourcePath, context) => {
-                const relativePath = path.relative(`${context}/dev`, resourcePath);
-                const [pathName] = relativePath.match(/^[^/]+/);
-                return `../img/${pathName}/${name}`;
-              },
+              outputPath: devMode
+                ? '../img'
+                : (name, resourcePath, context) => {
+                    const relativePath = path.relative(`${context}/dev`, resourcePath);
+                    const [pathName] = relativePath.match(/^[^/]+/);
+                    return `../img/${pathName}/${name}`;
+                  },
               // publicPath: '../img',
               esModule: false,
-              limit: 10000,
-              quality: 85,
+              limit: 8192,
             },
           },
         ],
       },
       {
-        test: /\.(jpe?g|svg|woff|woff2|eot|ttf|otf)$/,
+        test: /\.(woff|woff2|eot|ttf|otf)$/,
         include: resolve('dev'),
         exclude: /node_modules/,
         use: [
@@ -234,17 +286,15 @@ module.exports = {
                 if (devMode) return '[path][name].[ext]';
                 return '[name].[contenthash:8].[ext]';
               },
-              outputPath: (name, resourcePath, context) => {
-                const relativePath = path.relative(`${context}/dev`, resourcePath);
-                const [pathName] = relativePath.match(/^[^/]+/);
-                if (/\.(jpe?g|svg)$/.test(name)) {
-                  return `../img/${pathName}/${name}`;
-                }
-                return `../icon/${pathName}/${name}`;
-              },
+              outputPath: devMode
+                ? '../icon'
+                : (name, resourcePath, context) => {
+                    const relativePath = path.relative(`${context}/dev`, resourcePath);
+                    const [pathName] = relativePath.match(/^[^/]+/);
+                    return `../icon/${pathName}/${name}`;
+                  },
               // publicPath: '../icon',
               esModule: false,
-              quality: 85,
             },
           },
         ],
@@ -252,7 +302,6 @@ module.exports = {
     ],
   },
 };
-
 ```
 ```js
 // webpack.dll.js
@@ -292,7 +341,6 @@ module.exports = {
 // webpack.prod.js
 const merge = require('webpack-merge');
 const WorkboxPlugin = require('workbox-webpack-plugin');
-const OptimizeCSSAssetsPlugin = require('optimize-css-assets-webpack-plugin');
 const common = require('./webpack.common');
 
 module.exports = merge(common, {
@@ -307,18 +355,18 @@ module.exports = merge(common, {
     }),
   ],
   optimization: {
-    minimizer: [new OptimizeCSSAssetsPlugin({})],
-    moduleIds: 'hashed',
     runtimeChunk: 'single',
     splitChunks: {
-      minSize: 70000,
-      automaticNameDelimiter: '.',
+      chunks: 'all',
+      maxInitialRequests: Infinity,
+      minSize: 10000,
       cacheGroups: {
         vendor: {
           test: /[\\/]node_modules[\\/]/,
-          name: 'vendors',
-          chunks: 'all',
-          reuseExistingChunk: true,
+          name(module) {
+            const packageName = module.context.match(/[\\/]node_modules[\\/](.*?)([\\/]|$)/)[1];
+            return `npm.${packageName.replace('@', '')}`;
+          },
         },
       },
     },
@@ -336,12 +384,9 @@ function resolve(dir) {
 }
 
 module.exports = merge(common, {
-  devtool: 'inline-source-map',
+  mode: 'development',
   devServer: {
     contentBase: resolve('src/static/public'),
-  },
-  optimization: {
-    usedExports: true,
   },
 });
 ```
