@@ -2,6 +2,8 @@
 
 #### React Native加载本地Html研究
 
+[webview和html双向通信bridge](https://github.com/alinz/react-native-webview-bridge)
+
 https://www.jianshu.com/p/b1c7007aa6b8
 
 https://www.jianshu.com/p/f963839fca1a
