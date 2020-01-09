@@ -1,0 +1,36 @@
+* [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
+
+#### React Native加载本地Html研究
+
+https://www.jianshu.com/p/b1c7007aa6b8
+
+https://www.jianshu.com/p/f963839fca1a
+
+#### React Native WebView关闭缓存
+
+核心代码: webview的source参数里设置headers中的Cache-Control
+
+Cache-Control: no-cache或max-age=600, must-revalidate
+
+总结：
+
+no-cahce并不是表示无缓存，而是指使用缓存一定要先经过验证
+
+response header的no-cache和max-age=0和request header的max-age=0的作用是一样的：都要求在使用缓存之前进行验证
+
+request header的no-cache，则表示要重新获取请求，其作用类似于no-store
+
+参考链接：
+
+https://www.cnblogs.com/jkr666666/p/10559898.html
+
+https://segmentfault.com/a/1190000007317481
+
+https://blog.csdn.net/polo2044/article/details/80779528
+
+https://blog.csdn.net/eroswang/article/details/8302191
+
+https://blog.csdn.net/lqlqlq007/article/details/79940017
+
+https://blog.csdn.net/u012107143/article/details/100734720
+
