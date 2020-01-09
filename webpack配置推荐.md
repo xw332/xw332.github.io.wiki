@@ -36,6 +36,8 @@ tree-shaking
 
 * [使用 happypack 提升 Webpack 项目构建速度](https://blog.csdn.net/zgd826237710/article/details/88172290)
 
+* [webpack学习之路——各种错误报告](https://blog.csdn.net/ferrysoul/article/details/81632407)
+
 * [babel-preset-env使用指南](https://www.cnblogs.com/chyingp/p/understanding-babel-preset-env.html)
 
 * [Webpack-IE低版本兼容指南](https://www.cnblogs.com/godghdai/p/7657716.html)
