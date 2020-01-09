@@ -22,6 +22,8 @@ tree-shaking
 
 * [使用require方式打包html中的图片](https://www.cnblogs.com/zjfblog/p/11242245.html)
 
+* [webpack图片处理汇总](https://www.jianshu.com/p/7ac68719bac5)
+
 * [多页项目的webpack配置](https://blog.csdn.net/logan_LG/article/details/81110577)
 
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
@@ -39,6 +41,61 @@ https://www.jianshu.com/p/3bde54807f91
 
 
 我的webpack-demo配置
+```js
+// package.json
+{
+  "scripts": {
+    "clean": "rm -rf ./src/static/public",
+    "dev": "webpack-dev-server --inline --progress --mode development --config config/webpack.dev.js",
+    "build:dev": "npm run clean && webpack --mode development --config config/webpack.dev.js",
+    "build:dll": "npm run clean && webpack --mode production --config config/webpack.dll.js",
+    "build": "npm run clean && NODE_ENV=production webpack --mode production --config config/webpack.prod.js",
+    "lint": "eslint --ext .js --cache --fix dev config",
+    "precommit": "npm run lint && npm run build"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.7.7"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.7.7",
+    "@babel/plugin-syntax-dynamic-import": "^7.7.4",
+    "@babel/plugin-transform-runtime": "^7.7.6",
+    "@babel/preset-env": "^7.7.7",
+    "@babel/runtime-corejs3": "^7.7.7",
+    "babel-eslint": "^11.0.0-beta.2",
+    "babel-loader": "^8.0.6",
+    "babel-plugin-transform-remove-console": "^6.9.4",
+    "clean-webpack-plugin": "^3.0.0",
+    "copy-webpack-plugin": "^5.1.1",
+    "css-loader": "^3.4.1",
+    "eslint": "^6.8.0",
+    "eslint-config-prettier": "^6.9.0",
+    "eslint-friendly-formatter": "^4.0.1",
+    "eslint-plugin-babel": "^5.3.0",
+    "eslint-plugin-import": "^2.19.1",
+    "eslint-plugin-prettier": "^3.1.2",
+    "extract-text-webpack-plugin": "^3.0.2",
+    "file-loader": "^5.0.2",
+    "html-webpack-plugin": "^4.0.0-beta.11",
+    "html-withimg-loader": "^0.1.16",
+    "less": "^3.10.3",
+    "less-loader": "^5.0.0",
+    "mini-css-extract-plugin": "^0.9.0",
+    "optimize-css-assets-webpack-plugin": "^5.0.3",
+    "postcss-loader": "^3.0.0",
+    "prettier": "^1.19.1",
+    "style-loader": "^1.1.2",
+    "uglify-es": "^3.3.9",
+    "url-loader": "^3.0.0",
+    "webpack": "^4.41.5",
+    "webpack-cli": "^3.3.10",
+    "webpack-dev-server": "^3.10.1",
+    "webpack-merge": "^4.2.2",
+    "workbox-webpack-plugin": "^4.3.1"
+  },
+  "sideEffects": true
+}
+```
 ```js
 // webpack.common.js
 const path = require('path');
