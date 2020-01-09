@@ -1,6 +1,6 @@
-* [webpack 官网起步指南](https://webpack.js.org/guides/getting-started/)
+[webpack 官网起步指南](https://webpack.js.org/guides/getting-started/)
 
-* [webpack 中文起步指南](https://www.webpackjs.com/guides/getting-started/)
+[webpack 中文起步指南](https://www.webpackjs.com/guides/getting-started/)
 
 中文网的部分配置已经失效，可以参考英文官网：
 
@@ -10,12 +10,19 @@ webpack.optimize.CommonsChunkPlugin
 
 tree-shaking
 
-缓存
+缓存部分
 
+##### 扩展链接：
 
 * [html-webpack-plugin：处理html模版](https://www.npmjs.com/package/html-webpack-plugin)
 
 * [html-withimg-loader：处理html模版中的img标签](https://www.npmjs.com/package/html-withimg-loader)
+
+* [html-withimg-loader和file-loader冲突](https://www.cnblogs.com/webSong/p/12118595.html)
+
+* [使用require方式打包html中的图片](https://www.cnblogs.com/zjfblog/p/11242245.html)
+
+* [多页项目的webpack配置](https://blog.csdn.net/logan_LG/article/details/81110577)
 
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
 
@@ -24,6 +31,11 @@ Tree Shaking介绍：
 https://www.cnblogs.com/wzcsqaws/p/11571945.html
 
 https://www.jianshu.com/p/3bde54807f91
+
+遗留问题：
+
+- html和css在引用同一个小图时，会以重复的base64代码包含在各自的文件里（考虑这类图片单独文件夹并保持链接形式）
+- html-withimg-loader不支持ejs，会导致html-webpack-plugin解析变量失败（考虑通过require方式引入图片）
 
 
 我的webpack-demo配置
@@ -53,29 +65,31 @@ const plugins = [
   //   manifest: require('../dll/vendors-manifest.json'),
   // }),
   new MiniCssExtractPlugin({
-    filename: devMode ? '[name].css' : '[name].css', // [hash]
-    chunkFilename: devMode ? '[id].css' : '../style/[name].css', // [chunkhash:8]
+    filename: devMode ? '../style/[name].css' : '../style/[name].[hash].css',
+    chunkFilename: devMode ? '../style/[id].css' : '../style/[name].[chunkhash:8].css',
   }),
 ];
 buildlList.forEach(function(item) {
   entry[item] = `./dev/${item}/js/index`;
   plugins.push(
     new HtmlWebpackPlugin({
-      hash: true, // 给内嵌js和css加hash
+      hash: devMode,
       chunks: [item],
       filename: `../html/${item}.html`,
       template: `html-withimg-loader?min=false!./dev/${item}/index.html`,
       serviceWorkerLoader: `<script>${loadMinified(path.resolve(__dirname, 'service-worker-prod.js'))}</script>`,
-      minify: {
-        collapseWhitespace: true,
-        removeComments: true,
-        removeAttributeQuotes: true, // TODO:
-        removeRedundantAttributes: true,
-        removeScriptTypeAttributes: true,
-        removeStyleLinkTypeAttributes: true,
-        minifyCSS: true,
-        minifyJS: true,
-      },
+      minify: devMode
+        ? false
+        : {
+            collapseWhitespace: true,
+            removeComments: true,
+            removeAttributeQuotes: true, // TODO:
+            removeRedundantAttributes: true,
+            removeScriptTypeAttributes: true,
+            removeStyleLinkTypeAttributes: true,
+            minifyCSS: true,
+            minifyJS: true,
+          },
     })
   );
 });
@@ -274,7 +288,3 @@ module.exports = merge(common, {
   },
 });
 ```
-
-遗留问题：
-
-- html和css在引用同一个小图时，会以重复的base64代码包含在各自的文件里
