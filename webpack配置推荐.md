@@ -51,7 +51,8 @@ tree-shaking
 
 - html和css在引用同一个小图时，会以重复的base64代码包含在各自的文件里（考虑这类图片单独文件夹并保持链接形式）
 - html-withimg-loader不支持ejs，会导致html-webpack-plugin解析变量失败（考虑通过require方式引入图片）
-- image-webpack-loader做图片压缩，build失败，需要用cnpm的源重新安装一遍就能成功。另外默认的压缩比例，居然让图片变大，放弃。
+- 图片和css最终输出没有压缩
+- image-webpack-loader做图片压缩，会build失败，需要用cnpm的源重新安装一遍才能成功（神）。另外默认的压缩比例，居然让图片变大，放弃。
 
 
 我的webpack-demo配置
