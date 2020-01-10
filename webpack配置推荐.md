@@ -38,6 +38,8 @@ tree-shaking
 
 * [webpack-dev-server使用介绍](https://www.cnblogs.com/QxQstar/p/5961387.html)
 
+* [深入浅出的webpack构建工具--DevServer配置项](https://www.cnblogs.com/tugenhua0707/p/9418526.html)
+
 * [webpack学习之路——各种错误报告](https://blog.csdn.net/ferrysoul/article/details/81632407)
 
 * [babel-preset-env使用指南](https://www.cnblogs.com/chyingp/p/understanding-babel-preset-env.html)
