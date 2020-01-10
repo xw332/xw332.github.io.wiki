@@ -29,6 +29,12 @@ request header的no-cache，则表示要重新获取请求，其作用类似于n
 
 https://www.jianshu.com/p/8951810b2e88
 
+
+#### 用不了Xcode10模拟器解决方案
+
+https://www.jianshu.com/p/3dec6d391169
+
+
 参考链接：
 
 https://www.cnblogs.com/jkr666666/p/10559898.html
