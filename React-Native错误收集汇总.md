@@ -24,7 +24,7 @@
 和babel版本有关
 
 
-问题：
+问题：Module `assert` does not exist in the Haste module map
 
 解决：
 
