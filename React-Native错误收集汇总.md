@@ -24,7 +24,12 @@
 和babel版本有关
 
 
-问题：Module `assert` does not exist in the Haste module map 或 Module `crypto` does not exist in the Haste module map
+问题：Module `crypto` does not exist in the Haste module map
+
+解决：https://www.jianshu.com/p/dee734041a90
+
+
+问题：
 
 解决：
 
@@ -32,3 +37,4 @@
 问题：
 
 解决：
+
