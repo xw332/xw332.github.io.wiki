@@ -1,5 +1,15 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
+#### 修复mockjs在React Native环境不支持的问题
+```js
+window.Event = class Event {
+  constructor(type) {
+    this.type = type;
+    return this;
+  }
+};
+```
+
 
 #### React Native加载本地Html研究
 
