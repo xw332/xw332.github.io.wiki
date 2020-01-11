@@ -9,6 +9,7 @@ window.Event = class Event {
     return this;
   }
 };
+window.location = { href: '' }
 // index.js
 import './mockjs-rnfix';
 import Mock from 'mockjs';
