@@ -11,6 +11,7 @@ window.Event = class Event {
 };
 window.location = { href: '' }
 // index.js
+import axios from 'axios';
 import './mockjs-rnfix';
 import Mock from 'mockjs';
 ```
