@@ -7,6 +7,10 @@ rm -rf /tem/haste-map-react-native-packager-*
 重启xcode
 ```
 
+问题（常见度4星）：unknown argument type '__attibute__'
+
+解决：https://blog.csdn.net/askme_/article/details/101206086
+
 
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
 
@@ -15,7 +19,7 @@ rm -rf /tem/haste-map-react-native-packager-*
 和babel配置有关
 
 
-问题：react-native No bundle URL present
+问题（常见度4星）：react-native No bundle URL present
 
 解决：https://blog.csdn.net/c_kite/article/details/79215023
 
@@ -34,17 +38,65 @@ rm -rf /tem/haste-map-react-native-packager-*
 和babel版本有关
 
 
-问题：Module `crypto` does not exist in the Haste module map
+问题（常见度3星）：Module `crypto` does not exist in the Haste module map
 
 解决：https://www.jianshu.com/p/dee734041a90
 
 
-问题：No bundle URL present Make sure you’re running a packager server or have included a .jsbundle file
+问题（常见度4星）：No bundle URL present Make sure you’re running a packager server or have included a .jsbundle file
 
 解决：https://www.jianshu.com/p/4fc74ebf7865
+
+通常是上一个项目的进程未关闭
+
+
+问题（常见度4星）："xxx module " does not exisg in the haste module map
+
+解决：分缓存和写错代码引用，缓存就重启终端，写错引用就检查是否写了正确的相对路径
 
 
 问题：
 
 解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
+
 
