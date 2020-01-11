@@ -1,3 +1,11 @@
+官方的通用方案，除了代码的问题，先跑下总没错
+watchman watch-del-all
+npm start -- --reset-cache
+rm -rf /tem/haste-map-react-native-packager-*
+重启模拟器
+重启xcode
+
+
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
 
 解决：https://github.com/facebook/react-native/issues/20588
@@ -29,9 +37,9 @@
 解决：https://www.jianshu.com/p/dee734041a90
 
 
-问题：
+问题：No bundle URL present Make sure you’re running a packager server or have included a .jsbundle file
 
-解决：
+解决：https://www.jianshu.com/p/4fc74ebf7865
 
 
 问题：
