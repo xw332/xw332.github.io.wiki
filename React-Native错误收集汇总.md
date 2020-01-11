@@ -1,9 +1,11 @@
 官方的通用方案，除了代码的问题，先跑下总没错
+```
 watchman watch-del-all
 npm start -- --reset-cache
 rm -rf /tem/haste-map-react-native-packager-*
 重启模拟器
 重启xcode
+```
 
 
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
