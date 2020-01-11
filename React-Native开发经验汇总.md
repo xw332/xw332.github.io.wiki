@@ -2,12 +2,16 @@
 
 #### 修复mockjs在React Native环境不支持的问题
 ```js
+// mockjs-rnfix.js
 window.Event = class Event {
   constructor(type) {
     this.type = type;
     return this;
   }
 };
+// index.js
+import './mockjs-rnfix';
+import Mock from 'mockjs';
 ```
 
 
