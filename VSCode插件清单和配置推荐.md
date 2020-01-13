@@ -4,15 +4,15 @@
 
 * [React Native - Full Pack](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
 
-* [GitLens](https://www.jianshu.com/p/a91cb8a2e55d)
-
-* [Git History](https://blog.csdn.net/xiasohuai/article/details/88195949)
+* [GitLens](https://www.jianshu.com/p/a91cb8a2e55d) // 可以查看每行的代码作者
 
 * live Server
 
-* editorconfig
-
 * Document This
+
+扩展链接：
+
+https://mp.weixin.qq.com/s/wL9gUOmQLGuH2sIw7OYd1w
 
 // 我的编辑器配置
 ```js
@@ -78,7 +78,7 @@
   "prettier.requireConfig": false, // Require a 'prettierconfig' to format prettier
 
   // 设置doc this插件注释的内容，增加姓名，日期
-  "docthis.authorName": "wu.xie",
+  "docthis.authorName": "wu",
   "docthis.includeAuthorTag": true,
   "docthis.includeDateTag": true,
   "docthis.includeDescriptionTag": true,
@@ -88,5 +88,7 @@
 ```
 
 扩展链接：
+
 https://github.com/xw332/xw332.github.io/wiki/前端开发工具箱
+
 https://github.com/saysmy/vscode-settings
