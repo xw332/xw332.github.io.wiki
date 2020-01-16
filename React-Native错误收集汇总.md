@@ -70,33 +70,12 @@ rm -rf /tem/haste-map-react-native-packager-*
 解决：
 
 
-问题：
+扩展链接：
 
-解决：
+* [react-native常见错误整理](https://www.cnblogs.com/wood-life/p/10577812.html)
 
+https://blog.csdn.net/u010127332/article/details/83622209
 
-问题：
+http://www.chengxiangqian.com/?p=1357
 
-解决：
-
-
-问题：
-
-解决：
-
-
-问题：
-
-解决：
-
-
-问题：
-
-解决：
-
-
-问题：
-
-解决：
-
-
+https://www.jianshu.com/p/c9bbb8c9ed32
