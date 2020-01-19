@@ -55,9 +55,9 @@ rm -rf /tem/haste-map-react-native-packager-*
 解决：分缓存和写错代码引用，缓存就重启终端，写错引用就检查是否写了正确的相对路径
 
 
-问题：
+问题：could not obtain pthread_key
 
-解决：
+解决：未解决
 
 
 问题：
