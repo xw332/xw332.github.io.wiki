@@ -1,14 +1,18 @@
 // 我的编辑器插件
 
-* Chinese (Simplified) Language Pack for Visual Studio Code
+* Chinese (Simplified) Language Pack for Visual Studio Code：中文语言包
 
-* [React Native - Full Pack](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
+* [React Native - Full Pack：RN开发插件全家桶](https://marketplace.visualstudio.com/items?itemName=kelset.rn-full-pack)
 
-* [GitLens](https://www.jianshu.com/p/a91cb8a2e55d) // 可以查看每行的代码作者
+* Vetur：智能提示引入vue组件
 
-* live Server
+* [GitLens：可以查看每行的代码作者](https://www.jianshu.com/p/a91cb8a2e55d)
 
-* Document This
+* Npm Intellisense：智能提示import npm包引入
+
+* live Server：简单的http服务测试html
+
+* Document This：文档
 
 扩展链接：
 
