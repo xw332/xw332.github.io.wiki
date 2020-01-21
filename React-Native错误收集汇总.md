@@ -57,17 +57,19 @@ rm -rf /tem/haste-map-react-native-packager-*
 
 问题：could not obtain pthread_key
 
-解决：未解决
+解决：未解决，目前出现在老项目不支持Xcode11，运行中断
 
 
 问题：could not launch simulator for iphonesimulator
 
 解决：https://stackoverflow.com/questions/29296360/ios-simulator-is-not-launching
+删除模拟器或者重新下载Xcode
 
 
-问题：
+问题：no such file or directory XXXX文件找不到
 
-解决：
+解决：有一种可能是同时有多个项目的bash窗口，全部关掉之后，再重新编译
+在build phases => complie sources 下面找到文件删了 重新编译
 
 
 问题：
