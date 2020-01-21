@@ -60,6 +60,16 @@ rm -rf /tem/haste-map-react-native-packager-*
 解决：未解决
 
 
+问题：could not launch simulator for iphonesimulator
+
+解决：https://stackoverflow.com/questions/29296360/ios-simulator-is-not-launching
+
+
+问题：
+
+解决：
+
+
 问题：
 
 解决：
