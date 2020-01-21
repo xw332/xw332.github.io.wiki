@@ -72,9 +72,9 @@ rm -rf /tem/haste-map-react-native-packager-*
 在build phases => complie sources 下面找到文件删了 重新编译
 
 
-问题：
+问题：Cannot read property 'match' of undefined
 
-解决：
+解决：好像是npm工具坏了，需要每次删除package.lock.json
 
 
 问题：
