@@ -38,9 +38,16 @@ rm -rf /tem/haste-map-react-native-packager-*
 和babel版本有关
 
 
-问题（常见度3星）：Module `crypto` does not exist in the Haste module map
+问题（常见度4星）：Module `crypto` does not exist in the Haste module map
 
 解决：https://www.jianshu.com/p/dee734041a90
+使用react-native-crypto代替
+
+
+问题：undefined is not an object (evaluating 'RNRandomBytes.seed'
+
+解决：https://www.npmjs.com/package/react-native-randombytes
+react-native-randombytes命令行link失败，可以手动link修复
 
 
 问题（常见度4星）：No bundle URL present Make sure you’re running a packager server or have included a .jsbundle file
@@ -75,6 +82,15 @@ rm -rf /tem/haste-map-react-native-packager-*
 问题：Cannot read property 'match' of undefined
 
 解决：好像是npm工具坏了，需要每次删除package.lock.json
+
+问题：
+
+解决：
+
+
+问题：
+
+解决：
 
 
 问题：
