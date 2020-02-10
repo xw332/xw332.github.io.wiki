@@ -53,7 +53,11 @@ https://www.jianshu.com/p/3dec6d391169
 
 #### native-echarts 问题汇总
 
+https://www.jianshu.com/p/941a299cc5aa
+
 https://segmentfault.com/a/1190000015758777
+
+https://www.jianshu.com/p/36628c822546
 
 
 #### Flow 在 react 项目中基本使用
