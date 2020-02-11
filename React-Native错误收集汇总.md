@@ -6,6 +6,7 @@ rm -rf /tem/haste-map-react-native-packager-*
 重启模拟器
 重启xcode
 ```
+https://www.jianshu.com/p/2055696a182c
 
 问题（常见度4星）：unknown argument type '__attibute__'
 
