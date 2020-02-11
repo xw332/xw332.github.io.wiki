@@ -83,9 +83,10 @@ react-native-randombytes命令行link失败，可以手动link修复
 
 解决：好像是npm工具坏了，需要每次删除package.lock.json
 
-问题：
 
-解决：
+问题：UIManager.getViewManagerConfig is not a function
+
+解决：UIManager.getViewManagerConfig在0.58之后加入，一些组件如webview在0.58之前的版本下会报错，需要修改源码或者升级RN版本
 
 
 问题：
