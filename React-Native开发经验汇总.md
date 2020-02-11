@@ -1,5 +1,9 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
+#### Xcode build慢的两个解决方法
+
+https://www.jianshu.com/p/023e08fbb1f8
+
 #### 修复mockjs在React Native环境不支持的问题
 ```js
 // mockjs-rnfix.js
