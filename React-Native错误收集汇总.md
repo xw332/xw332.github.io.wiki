@@ -79,19 +79,21 @@ react-native-randombytes命令行link失败，可以手动link修复
 在build phases => complie sources 下面找到文件删了 重新编译
 
 
-问题：Cannot read property 'match' of undefined
+问题（常见度2星）：Cannot read property 'match' of undefined
 
 解决：好像是npm工具坏了，需要每次删除package.lock.json
 
 
-问题：UIManager.getViewManagerConfig is not a function
+问题（常见度4星）：UIManager.getViewManagerConfig is not a function
 
-解决：UIManager.getViewManagerConfig在0.58之后加入，一些组件如webview在0.58之前的版本下会报错，需要修改源码或者升级RN版本
+解决：使用低版本插件如6.11.1的webview，或者升级RN版本到0.58以上，或者修改插件源码
+UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的RN版本下会报错
 
 
-问题：
+问题（常见度4星）：Undefined symbols for architecture x86_64: "_JSClassCreate"
 
-解决：
+解决："Link Binary With Libraries"  里加入  JavaScriptCore.framework
+和ios12的系统版本有关
 
 
 问题：
