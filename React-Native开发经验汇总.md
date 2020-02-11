@@ -51,7 +51,15 @@ https://www.jianshu.com/p/8951810b2e88
 https://www.jianshu.com/p/3dec6d391169
 
 
-#### native-echarts 问题汇总
+#### echarts图表组件
+
+https://www.npmjs.com/package/react-native-secharts
+
+https://www.npmjs.com/package/react-native-echarts-wrapper
+
+https://www.npmjs.com/package/native-echarts
+
+native-echarts 问题汇总
 
 https://www.jianshu.com/p/941a299cc5aa
 
