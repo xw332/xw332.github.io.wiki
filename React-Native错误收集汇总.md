@@ -13,6 +13,11 @@ https://www.jianshu.com/p/2055696a182c
 解决：https://blog.csdn.net/askme_/article/details/101206086
 
 
+问题（常见度4星）：Could not find iPhone X simulator
+
+解决：https://www.cnblogs.com/lude1994/p/11076196.html
+
+
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
 
 解决：https://github.com/facebook/react-native/issues/20588
