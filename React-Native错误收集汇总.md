@@ -17,6 +17,8 @@ https://www.jianshu.com/p/2055696a182c
 
 解决：https://www.cnblogs.com/lude1994/p/11076196.html
 
+https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
+
 
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
 
@@ -47,12 +49,14 @@ https://www.jianshu.com/p/2055696a182c
 问题（常见度4星）：Module `crypto` does not exist in the Haste module map
 
 解决：https://www.jianshu.com/p/dee734041a90
+
 使用react-native-crypto代替
 
 
 问题：undefined is not an object (evaluating 'RNRandomBytes.seed'
 
 解决：https://www.npmjs.com/package/react-native-randombytes
+
 react-native-randombytes命令行link失败，可以手动link修复
 
 
@@ -76,12 +80,14 @@ react-native-randombytes命令行link失败，可以手动link修复
 问题：could not launch simulator for iphonesimulator
 
 解决：https://stackoverflow.com/questions/29296360/ios-simulator-is-not-launching
+
 删除模拟器或者重新下载Xcode
 
 
 问题：no such file or directory XXXX文件找不到
 
 解决：有一种可能是同时有多个项目的bash窗口，全部关掉之后，再重新编译
+
 在build phases => complie sources 下面找到文件删了 重新编译
 
 
@@ -93,12 +99,14 @@ react-native-randombytes命令行link失败，可以手动link修复
 问题（常见度4星）：UIManager.getViewManagerConfig is not a function
 
 解决：使用低版本插件如6.11.1的webview，或者升级RN版本到0.58以上，或者修改插件源码
+
 UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的RN版本下会报错
 
 
 问题（常见度4星）：Undefined symbols for architecture x86_64: "_JSClassCreate"
 
 解决："Link Binary With Libraries"  里加入  JavaScriptCore.framework
+
 和ios12的系统版本有关
 
 
