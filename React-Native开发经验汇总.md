@@ -4,6 +4,12 @@
 
 https://www.jianshu.com/p/023e08fbb1f8
 
+
+#### 手动下载RN依赖的第三方库，解决下载卡住的问题
+
+https://www.cnblogs.com/richard-youth/p/9718892.html
+
+
 #### 修复mockjs在React Native环境不支持的问题
 ```js
 // mockjs-rnfix.js
@@ -19,7 +25,6 @@ import axios from 'axios';
 import './mockjs-rnfix';
 import Mock from 'mockjs';
 ```
-
 
 #### React Native加载本地Html研究
 
