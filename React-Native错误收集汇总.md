@@ -1,10 +1,11 @@
 官方的通用方案，除了代码的问题，先跑下总没错
-```
+
 初步清理：watchman watch-del-all && rm -rf /tem/haste-map-react-native-packager-*
+
 深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
-重启模拟器
-重启xcode
-```
+
+重启模拟器/重启xcode
+
 https://www.jianshu.com/p/2055696a182c
 
 https://blog.csdn.net/zwkkkk1/article/details/95589414
