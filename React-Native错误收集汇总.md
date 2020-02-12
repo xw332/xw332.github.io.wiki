@@ -1,10 +1,10 @@
 官方的通用方案，除了代码的问题，先跑下总没错
 
-初步清理：watchman watch-del-all && rm -fr $TMPDIR/react-native-packager-cache-* && rm -rf /tem/haste-map-react-native-packager-*
+初步清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && rm -rf $TMPDIR/haste-map-react-native-packager-*
 
-深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
+深度清理：rm -rf $TMPDIR/react-* && npm cache clean --force && npm start -- -- reset-cache
 
-聊胜于无：重启模拟器/重启Xcode
+最后尝试：重启模拟器/重启Xcode
 
 https://www.jianshu.com/p/2055696a182c
 
