@@ -1,8 +1,10 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
-#### Xcode build慢的两个解决方法
+#### Xcode build慢的几个解决方案
 
-https://www.jianshu.com/p/023e08fbb1f8
+https://blog.csdn.net/zhaoxy_thu/article/details/30073485
+
+https://www.jianshu.com/p/c805949c2d33
 
 
 #### 手动下载RN依赖的第三方库，解决下载卡住的问题
