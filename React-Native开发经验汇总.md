@@ -11,6 +11,14 @@ https://www.jianshu.com/p/c805949c2d33
 
 https://www.cnblogs.com/richard-youth/p/9718892.html
 
+三方库目录，0.58及以上版本：
+
+~/Library/Caches/com.facebook.ReactNativeBuild
+
+0.58以下的版本：
+
+~/.rncache
+
 
 #### ReactNative ios.jsbundle文件生成
 
