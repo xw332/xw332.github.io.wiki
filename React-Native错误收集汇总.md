@@ -1,10 +1,10 @@
 官方的通用方案，除了代码的问题，先跑下总没错
 
-初步清理：watchman watch-del-all && rm -rf /tem/haste-map-react-native-packager-*
+初步清理：watchman watch-del-all && rm -fr $TMPDIR/react-native-packager-cache-* && rm -rf /tem/haste-map-react-native-packager-*
 
-深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
+深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
 
-聊胜于无：重启模拟器/重启xcode
+聊胜于无：重启模拟器/重启Xcode
 
 https://www.jianshu.com/p/2055696a182c
 
@@ -12,9 +12,10 @@ https://blog.csdn.net/zwkkkk1/article/details/95589414
 
 https://stackoverflow.com/questions/46878638/how-to-clear-react-native-cache/52383821#52383821
 
-问题（常见度4星）：unknown argument type '__attibute__'
 
-解决：https://blog.csdn.net/askme_/article/details/101206086
+问题（常见度4星）：react-native run-ios 之后模拟器启动了，但是项目没运行
+
+解决：需要手动react-native start，启动项目
 
 
 问题（常见度4星）：Could not find iPhone X simulator
@@ -24,7 +25,12 @@ https://stackoverflow.com/questions/46878638/how-to-clear-react-native-cache/523
 https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
 
 
-问题：xCode编译的时候进度条卡住，也不报错
+问题（常见度4星）：unknown argument type '__attibute__'
+
+解决：https://blog.csdn.net/askme_/article/details/101206086
+
+
+问题：Xcode编译的时候进度条卡住，也不报错
 
 解决：https://www.cnblogs.com/richard-youth/p/9718892.html
 
