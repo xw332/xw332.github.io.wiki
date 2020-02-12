@@ -4,7 +4,7 @@
 
 深度清理：rm -rf $TMPDIR/react-* && npm cache clean --force && npm start -- -- reset-cache
 
-最后尝试：重启模拟器/重启Xcode
+最后尝试：重启终端/重启模拟器/重启Xcode/重启电脑
 
 https://www.jianshu.com/p/2055696a182c
 
