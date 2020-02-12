@@ -62,6 +62,11 @@ https://www.jianshu.com/p/8951810b2e88
 https://www.jianshu.com/p/3dec6d391169
 
 
+#### Xcode的硬盘缓存占用定期清理
+
+https://www.v2ex.com/t/397902
+
+
 #### echarts图表组件
 
 https://www.npmjs.com/package/react-native-secharts
