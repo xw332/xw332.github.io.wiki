@@ -12,6 +12,11 @@ https://www.jianshu.com/p/c805949c2d33
 https://www.cnblogs.com/richard-youth/p/9718892.html
 
 
+#### ReactNative ios.jsbundle文件生成
+
+https://www.jianshu.com/p/ea00601dbe0f
+
+
 #### 修复mockjs在React Native环境不支持的问题
 ```js
 // mockjs-rnfix.js
