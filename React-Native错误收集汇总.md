@@ -1,11 +1,15 @@
 官方的通用方案，除了代码的问题，先跑下总没错
 ```
-watchman watch-del-all
-rm -rf /tem/haste-map-react-native-packager-*
+初步清理：watchman watch-del-all && rm -rf /tem/haste-map-react-native-packager-*
+深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
 重启模拟器
 重启xcode
 ```
 https://www.jianshu.com/p/2055696a182c
+
+https://blog.csdn.net/zwkkkk1/article/details/95589414
+
+https://stackoverflow.com/questions/46878638/how-to-clear-react-native-cache/52383821#52383821
 
 问题（常见度4星）：unknown argument type '__attibute__'
 
