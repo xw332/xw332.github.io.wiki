@@ -4,7 +4,7 @@
 
 深度清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && npm cache clean --force && npm start -- -- reset-cache
 
-重启模拟器/重启xcode
+聊胜于无：重启模拟器/重启xcode
 
 https://www.jianshu.com/p/2055696a182c
 
