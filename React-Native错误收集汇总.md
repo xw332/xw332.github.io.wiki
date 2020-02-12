@@ -20,6 +20,15 @@ https://www.jianshu.com/p/2055696a182c
 https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
 
 
+问题：xCode编译的时候进度条卡住，也不报错
+
+解决：https://www.cnblogs.com/richard-youth/p/9718892.html
+
+很可能是下载第三方依赖时，下载速度太慢所以卡住，也不报错
+
+第三方依赖库百度盘链接：http://pan.baidu.com/s/1kVDUAZ9
+
+
 问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
 
 解决：https://github.com/facebook/react-native/issues/20588
