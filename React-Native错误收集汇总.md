@@ -25,7 +25,7 @@ https://stackoverflow.com/questions/46878638/how-to-clear-react-native-cache/523
 https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
 
 
-问题（常见度4星）：unknown argument type '__attibute__'
+问题（常见度4星）：unknown argument type ```'__attibute__'```
 
 解决：https://blog.csdn.net/askme_/article/details/101206086
 
