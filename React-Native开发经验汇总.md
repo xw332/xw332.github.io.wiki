@@ -99,6 +99,11 @@ native-echarts组件Android打包修改
 https://blog.csdn.net/zzqwxx/article/details/80856738
 
 
+#### bugly - 腾讯异常统计平台接入
+
+https://bugly.qq.com/docs/user-guide/instruction-manual-android/?v=20200114181137
+
+
 #### Flow 在 react 项目中基本使用
 
 https://blog.csdn.net/mjzhang1993/article/details/82692674
