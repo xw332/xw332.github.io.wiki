@@ -29,6 +29,10 @@ https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
 
 解决：https://blog.csdn.net/askme_/article/details/101206086
 
+https://blog.csdn.net/lizhijian21/article/details/101367768
+
+低版本RN在新版本Xcode下会有这个问题
+
 
 问题：Xcode编译的时候进度条卡住，也不报错
 
