@@ -94,7 +94,9 @@ https://www.jianshu.com/p/941a299cc5aa
 
 https://segmentfault.com/a/1190000015758777
 
-https://www.jianshu.com/p/36628c822546
+native-echarts组件Android打包修改
+
+https://blog.csdn.net/zzqwxx/article/details/80856738
 
 
 #### Flow 在 react 项目中基本使用
