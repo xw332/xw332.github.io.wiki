@@ -25,7 +25,7 @@ https://stackoverflow.com/questions/46878638/how-to-clear-react-native-cache/523
 https://www.cnblogs.com/gdsblog/archive/2019/12/15/12042103.html
 
 
-问题（常见度4星）：unknown argument type ```'__attibute__'```
+问题（常见度4星）：unknown argument type `'__attibute__'`
 
 解决：https://blog.csdn.net/askme_/article/details/101206086
 
@@ -149,3 +149,24 @@ http://www.chengxiangqian.com/?p=1357
 https://www.jianshu.com/p/c9bbb8c9ed32
 
 https://www.wandouip.com/t5i147163/
+
+
+#### 打包安卓碰到的问题
+
+问题：echarts图表不显示
+
+解决：https://blog.csdn.net/zzqwxx/article/details/80856738
+
+
+问题：build.gradle 引用三方库报错 `maven { url '$rootDir/../node_modules/react-native/android'}`
+
+解决：把单引号换成双引号
+
+
+#### 打包ios碰到的问题
+
+问题：xcpretty: command not found
+
+解决：https://github.com/xcpretty/xcpretty
+
+安装命令：gem install xcpretty
