@@ -25,7 +25,25 @@ https://www.cnblogs.com/richard-youth/p/9718892.html
 https://www.jianshu.com/p/ea00601dbe0f
 
 
-#### 修复mockjs在React Native环境不支持的问题
+#### ReactNative的ios自动化打包流程记录
+1、生成p12证书
+2、在苹果开发者网站上创建项目，添加测试机唯一号
+3、在Xcode上登录开发账号，并正常编译
+4、创建sh打包脚本
+脚本中需要用到的变量：
+输入参数：app_name、scheme_name、xcodeproj_path、InfoPlist_path、ExportOptions.plist、CFBundleShortVersionString、CFBundleVersion、
+输出目录：export_path、archive_path、ipa_path
+核心代码：
+```sh
+xcodebuild archive -project $workspace_path -scheme $scheme_name -configuration $buildConfiguration -archivePath $archive_path -sdk iphoneos
+xcodebuild -exportArchive -archivePath $archive_path -exportOptionsPlist $ExportOptionsPlist -exportPath $export_path -PROVISIONING_PROFILE="Automatic" -allowProvisioningUpdates
+```
+成功生成ipa和plist后，可以上传七牛或fir
+
+https://blog.csdn.net/gauss_li/article/details/51062504
+
+
+#### 修复mockjs在ReactNative环境不支持的问题
 ```js
 // mockjs-rnfix.js
 window.Event = class Event {
