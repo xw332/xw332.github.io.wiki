@@ -27,34 +27,73 @@ https://www.jianshu.com/p/ea00601dbe0f
 
 #### ReactNative的ios自动化打包流程记录
 
-1、生成p12证书
+1、生成.p12证书
 
-2、在苹果开发者网站上创建项目，添加测试机唯一号
+登录苹果开发者网站，创建自己app的Bundle Identifier对应的App ID，上传本地签名文件，生成Apple Push Services，下载并双击导入钥匙串，在新加的证书上右击导出，输入密码，就会生成p12证书，可以发给别人或者个推之类的推送网站
 
-3、在Xcode上登录开发账号，并正常编译
+2、生成.mobileprovision文件
 
-4、创建sh打包脚本
+登录苹果开发者网站，添加测试机设备号，生成并下载包含设备信息的文件
+
+4、在Xcode上登录开发者账号，配置上面生成的依赖文件，并正常编译archive
+
+5、创建sh打包脚本
 
 脚本中需要用到的变量：
 
-输入参数：app_name、scheme_name、xcodeproj_path、InfoPlist_path、ExportOptions.plist、CFBundleShortVersionString、CFBundleVersion
+输入变量：app_name、scheme_name、xcodeproj_path、InfoPlist_path、ExportOptions.plist、CFBundleShortVersionString、CFBundleVersion
 
-输出目录：export_path、archive_path、ipa_path
+输出变量：export_path、archive_path、ipa_path
 
 核心代码：
 ```sh
 xcodebuild archive -project $workspace_path -scheme $scheme_name -configuration $buildConfiguration -archivePath $archive_path -sdk iphoneos
 xcodebuild -exportArchive -archivePath $archive_path -exportOptionsPlist $ExportOptionsPlist -exportPath $export_path -PROVISIONING_PROFILE="Automatic" -allowProvisioningUpdates
 ```
-成功生成ipa和plist后，可以上传七牛或fir
+成功生成ipa和plist后，开发包可以上传七牛或fir，正式包可以上传testflight或appstore
+
+参考链接：
+
+https://blog.csdn.net/jia12216/article/details/82685687
 
 https://blog.csdn.net/gauss_li/article/details/51062504
 
-https://idmsa.apple.com/IDMSWebAuth/signin
+https://developer.apple.com/
 
 https://testflight.apple.com/
 
 https://fir.im/
+
+
+#### ReactNative的安卓自动化打包流程记录
+
+1、登录甲骨文官网或国内的软件网站，下载安装JDK1.8
+
+2、生成签名密钥my-release-key.keystore
+
+核心代码：`keytool -genkeypair -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000`
+
+3、把签名配置加入到项目的android/gradle.properties和android/app/build.gradle文件中
+
+4、替换android/build.gradle文件里的google()和jcenter()为阿里云链接，加快依赖包下载速度，
+
+5、生产apk包
+
+先执行`sudo chmod +x gradlew`，为gradlew命令添加可执行权限
+
+再执行`cd android && ./gradlew assembleRelease`
+
+APK 文件位于android/app/build/outputs/apk/release/app-release.apk
+
+参考链接：
+
+https://reactnative.cn/docs/signed-apk-android/
+
+https://maven.aliyun.com
+
+https://blog.csdn.net/yyh352091626/article/details/52343951
+
+
 
 
 #### 修复mockjs在ReactNative环境不支持的问题
