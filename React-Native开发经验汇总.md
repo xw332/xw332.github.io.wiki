@@ -29,11 +29,13 @@ https://www.jianshu.com/p/ea00601dbe0f
 
 1、生成.p12证书
 
-登录苹果开发者网站，创建自己app的Bundle Identifier对应的App ID，上传本地签名文件，生成Apple Push Services，下载并双击导入钥匙串，在新加的证书上右击导出，输入密码，就会生成p12证书，可以发给别人或者个推之类的推送网站
+登录苹果开发者网站：https://developer.apple.com/
+
+创建自己app的Bundle Identifier对应的App ID，上传本地签名文件，生成Apple Push Services，下载并双击导入钥匙串，在新加的证书上右击导出，输入密码，就会生成p12证书，可以发给别人或者个推之类的推送网站
 
 2、生成.mobileprovision文件
 
-登录苹果开发者网站，添加测试机设备号，生成并下载包含设备信息的文件
+在苹果开发者网站，添加测试机设备号，生成并下载包含设备信息的文件
 
 4、在Xcode上登录开发者账号，配置上面生成的依赖文件，并正常编译archive
 
@@ -58,9 +60,9 @@ https://blog.csdn.net/jia12216/article/details/82685687
 
 https://blog.csdn.net/gauss_li/article/details/51062504
 
-https://developer.apple.com/
-
 https://testflight.apple.com/
+
+https://itunesconnect.apple.com/
 
 https://fir.im/
 
