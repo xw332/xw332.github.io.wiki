@@ -1,5 +1,7 @@
 * [npm包源管理工具：cgr](https://segmentfault.com/a/1190000018927382)
 
+推荐使用taobao源，而且最好把https改成http，平均速度能在60-100ms之间
+
 依赖包版本：
 
 * [更新依赖包版本：npm outdated](https://segmentfault.com/a/1190000020644636)
