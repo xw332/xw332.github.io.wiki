@@ -24,3 +24,5 @@ https://www.cnblogs.com/lsgxeva/p/8746644.html
 https://blog.csdn.net/weixin_43318626/article/details/89878536
 
 https://blog.csdn.net/xuming9/article/details/78148229
+
+[Docker + webpack 打包前端项目](https://www.cnblogs.com/binb/p/webpack-docker.html)
