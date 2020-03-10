@@ -96,8 +96,6 @@ https://maven.aliyun.com
 https://blog.csdn.net/yyh352091626/article/details/52343951
 
 
-
-
 #### 修复mockjs在ReactNative环境不支持的问题
 ```js
 // mockjs-rnfix.js
@@ -114,13 +112,15 @@ import './mockjs-rnfix';
 import Mock from 'mockjs';
 ```
 
-#### React Native加载本地Html研究
+#### React Native webview 的三方扩展包
 
-[webview和html双向通信bridge](https://github.com/alinz/react-native-webview-bridge)
+react-native-webview：版本比RN自带的旧版webview新，打开页面比旧版快，尤其在应用冷启动后的页面首次加载比较明显
 
-https://www.jianshu.com/p/b1c7007aa6b8
+https://www.npmjs.com/package/react-native-webview
 
-https://www.jianshu.com/p/f963839fca1a
+https://www.npmjs.com/package/react-native-webview-file-upload-android
+
+https://www.npmjs.com/package/react-native-android-fullscreen-webview-video
 
 
 #### React Native WebView关闭缓存
@@ -136,6 +136,15 @@ no-cahce并不是表示无缓存，而是指使用缓存一定要先经过验证
 response header的no-cache和max-age=0和request header的max-age=0的作用是一样的：都要求在使用缓存之前进行验证
 
 request header的no-cache，则表示要重新获取请求，其作用类似于no-store
+
+
+#### React Native加载本地Html研究
+
+[webview和html双向通信bridge](https://github.com/alinz/react-native-webview-bridge)
+
+https://www.jianshu.com/p/b1c7007aa6b8
+
+https://www.jianshu.com/p/f963839fca1a
 
 
 #### React Native 网络请求axios封装
