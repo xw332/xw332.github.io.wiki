@@ -2,6 +2,18 @@
 
 推荐使用taobao源，而且最好把https改成http，平均速度能在60-100ms之间
 
+
+npm包本地调试：
+
+假设npm包名为xxx
+
+在npm包的本地目录运行：npm link，会自动把当前目录映射到本机全局
+
+在业务项目的文件夹运行：npm link xxx，会把全局的xxx包映射到当前目录
+
+这样就能在业务项目里，使用npm包里，并且支持动态更新
+
+
 依赖包版本：
 
 * [更新依赖包版本：npm outdated](https://segmentfault.com/a/1190000020644636)
@@ -9,6 +21,7 @@
 * [同步最新版本到package.json](https://blog.csdn.net/wkl305268748/article/details/76641323)
 
 * [锁定依赖包版本：--save-exact](https://blog.csdn.net/weixin_43621379/article/details/94396652)
+
 
 crypto依赖报错：
 
