@@ -1,9 +1,11 @@
+#### npm包源管理
+
 * [npm包源管理工具：cgr](https://segmentfault.com/a/1190000018927382)
 
 推荐使用taobao源，而且最好把https改成http，平均速度能在60-100ms之间
 
 
-npm包本地调试：
+#### npm包本地调试
 
 假设npm包名为xxx
 
@@ -14,7 +16,7 @@ npm包本地调试：
 这样就能在业务项目里，使用npm包里，并且支持动态更新
 
 
-依赖包版本：
+#### 依赖包版本
 
 * [更新依赖包版本：npm outdated](https://segmentfault.com/a/1190000020644636)
 
@@ -23,7 +25,7 @@ npm包本地调试：
 * [锁定依赖包版本：--save-exact](https://blog.csdn.net/weixin_43621379/article/details/94396652)
 
 
-crypto依赖报错：
+#### crypto依赖报错
 
 npm包已经废弃了
 
