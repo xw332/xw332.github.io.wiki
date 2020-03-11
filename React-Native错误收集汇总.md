@@ -132,6 +132,11 @@ UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的
 
 和ios12的系统版本有关
 
+问题：pod install提示：bad interpreter: No such file or directory信息
+
+解决：https://www.jianshu.com/p/99aae0af1c6c
+
+和Mac系统升级有关
 
 问题：
 
