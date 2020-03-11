@@ -112,7 +112,15 @@ import './mockjs-rnfix';
 import Mock from 'mockjs';
 ```
 
-#### React Native webview 的三方扩展包
+#### React Native webview
+
+移动 H5 首屏秒开优化方案探讨
+
+https://blog.cnbang.net/tech/3477/
+
+WebView性能、体验分析与优化
+
+https://tech.meituan.com/2017/06/09/webviewperf.html
 
 react-native-webview：版本比RN自带的旧版webview新，打开页面比旧版快，尤其在应用冷启动后的页面首次加载比较明显
 
