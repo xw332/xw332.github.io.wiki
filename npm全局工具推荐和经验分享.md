@@ -1,9 +1,13 @@
-#### npm包源管理
+#### npm install 下载很慢的解决办法
 
 * [npm包源管理工具：cgr](https://segmentfault.com/a/1190000018927382)
 
 推荐使用taobao源，而且最好把https改成http，平均速度能在60-100ms之间
 
+
+#### cocoapods下载很慢的解决办法
+
+https://www.jianshu.com/p/d3467cbc73d6
 
 #### npm包本地调试
 
