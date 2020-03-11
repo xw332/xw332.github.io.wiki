@@ -7,7 +7,8 @@
 
 #### cocoapods下载很慢的解决办法
 
-https://www.jianshu.com/p/d3467cbc73d6
+https://www.jianshu.com/p/dfa893db2190
+
 
 #### npm包本地调试
 
