@@ -122,6 +122,10 @@ WebView性能、体验分析与优化
 
 https://tech.meituan.com/2017/06/09/webviewperf.html
 
+React Native如何优雅的处理WebView加载无效的uri
+
+https://zhuanlan.zhihu.com/p/38723774
+
 react-native-webview：版本比RN自带的旧版webview新，打开页面比旧版快，尤其在应用冷启动后的页面首次加载比较明显
 
 https://www.npmjs.com/package/react-native-webview
