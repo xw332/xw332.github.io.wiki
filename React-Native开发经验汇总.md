@@ -126,6 +126,15 @@ React Native如何优雅的处理WebView加载无效的uri
 
 https://zhuanlan.zhihu.com/p/38723774
 
+react native 关于ScrollView嵌套WebView的交互问题
+
+https://blog.csdn.net/u010379595/article/details/84848673
+
+react-native-webview HTML和RN通信 互传、接收数据（H5上传图片为例）
+
+https://www.jianshu.com/p/0beb7c361f60
+
+
 react-native-webview：版本比RN自带的旧版webview新，打开页面比旧版快，尤其在应用冷启动后的页面首次加载比较明显
 
 https://www.npmjs.com/package/react-native-webview
