@@ -134,6 +134,10 @@ react-native-webview HTML和RN通信 互传、接收数据（H5上传图片为�
 
 https://www.jianshu.com/p/0beb7c361f60
 
+一行代码搞定react-native-webview 安卓无法播放h5视频问题
+
+https://segmentfault.com/a/1190000020381775
+
 
 react-native-webview：版本比RN自带的旧版webview新，打开页面比旧版快，尤其在应用冷启动后的页面首次加载比较明显
 
