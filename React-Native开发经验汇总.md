@@ -7,6 +7,11 @@ https://blog.csdn.net/zhaoxy_thu/article/details/30073485
 https://www.jianshu.com/p/c805949c2d33
 
 
+#### Xcode清理硬盘空间
+
+https://www.jianshu.com/p/bfa10b5c4234
+
+
 #### 手动下载RN依赖的第三方库，解决下载卡住的问题
 
 https://www.cnblogs.com/richard-youth/p/9718892.html
