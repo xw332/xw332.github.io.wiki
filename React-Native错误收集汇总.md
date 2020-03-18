@@ -62,6 +62,11 @@ PropTypes必须要用static声明，否则报错
 解决：https://www.jianshu.com/p/49718bbebc7b
 
 
+问题：Can't find variable: require
+
+解决：https://github.com/facebook/react-native/issues/3379
+
+
 问题（常见度4星）：react-native No bundle URL present
 
 解决：https://blog.csdn.net/c_kite/article/details/79215023
