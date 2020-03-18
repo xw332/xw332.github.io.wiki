@@ -43,11 +43,23 @@ https://blog.csdn.net/lizhijian21/article/details/101367768
 第三方依赖库百度盘链接：http://pan.baidu.com/s/1kVDUAZ9
 
 
-问题：Cannot read property 'bind' of undefined / undefined is not an object evaluating _this._setComponentRef.bind
+问题：Cannot read property 'bind' of undefined 或 undefined is not an object evaluating _this._setComponentRef.bind 或 Cannot read property 'bindings' of null
 
 解决：https://github.com/facebook/react-native/issues/20588
 
 和babel配置有关
+
+
+问题：PropTypes.number 报错
+
+解决：https://www.jianshu.com/p/73bb6f75ed31
+
+PropTypes必须要用static声明，否则报错
+
+
+问题：Unexpected trailing comma after rest element
+
+解决：https://www.jianshu.com/p/49718bbebc7b
 
 
 问题（常见度4星）：react-native No bundle URL present
@@ -59,7 +71,7 @@ https://blog.csdn.net/lizhijian21/article/details/101367768
 
 解决：https://github.com/facebook/react-native/blob/0.55-stable/Libraries/Utilities/mergeFast.js
 
-0.56已经删掉了这个文件
+0.56已经删掉了这个文件，部分三方库如react-native-text-gradient需要升级
 
 
 问题：.overrides is not allowed in preset options
