@@ -16,6 +16,8 @@ tree-shaking
 
 * [webpack 最佳配置指北](https://blog.csdn.net/lunahaijiao/article/details/103825889)
 
+* [webpack react 配置入门](https://blog.csdn.net/hbiao68/article/details/104163719)
+
 * [html-webpack-plugin：处理html模版](https://www.npmjs.com/package/html-webpack-plugin)
 
 * [html-withimg-loader：处理html模版中的img标签](https://www.npmjs.com/package/html-withimg-loader)
@@ -28,13 +30,19 @@ tree-shaking
 
 * [多页项目的webpack配置](https://blog.csdn.net/logan_LG/article/details/81110577)
 
+* [webpack4.x 代码分割code spliting和代码懒加载](https://blog.csdn.net/hbiao68/article/details/104129802)
+
 * [包加载优化：Tree Shaking](https://www.cnblogs.com/wzcsqaws/p/11571945.html)
 
 * [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
 
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
 
+* [HappyPack多个进程处理loader](https://blog.csdn.net/hbiao68/article/details/104289428)
+
 * [使用 happypack 提升 Webpack 项目构建速度](https://blog.csdn.net/zgd826237710/article/details/88172290)
+
+* [webpack-dev-middleware和webpack-dev-server区别](https://blog.csdn.net/hbiao68/article/details/104115981)
 
 * [webpack-dev-server使用介绍](https://www.cnblogs.com/QxQstar/p/5961387.html)
 
@@ -42,9 +50,15 @@ tree-shaking
 
 * [source map配置](https://blog.csdn.net/qq_35732147/article/details/90709950)
 
+* [js压缩插件UglifyJS、ParallelUglifyPlugin](https://blog.csdn.net/hbiao68/article/details/104282547)
+
 * [webpack学习之路——各种错误报告](https://blog.csdn.net/ferrysoul/article/details/81632407)
 
 * [babel-preset-env使用指南](https://www.cnblogs.com/chyingp/p/understanding-babel-preset-env.html)
+
+* [babel-polyfill @babel-runtime @babel-runtime-corejs2关系](https://blog.csdn.net/hbiao68/article/details/104100731)
+
+* [webpack4.x eslint配置](https://blog.csdn.net/hbiao68/article/details/104070149)
 
 * [Webpack-IE低版本兼容指南](https://www.cnblogs.com/godghdai/p/7657716.html)
 
