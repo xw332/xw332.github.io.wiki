@@ -1,3 +1,9 @@
+#### npm的基本用法
+
+* [npm的基本用法学习](https://blog.csdn.net/hbiao68/article/details/104111534)
+
+* [npm 发布组件（插件）](https://blog.csdn.net/hbiao68/article/details/104111641)
+
 #### npm install 下载很慢的解决办法
 
 * [npm包源管理工具：cgr](https://segmentfault.com/a/1190000018927382)
