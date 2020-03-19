@@ -62,21 +62,13 @@ PropTypes必须要用static声明，否则报错
 解决：https://www.jianshu.com/p/49718bbebc7b
 
 
-问题：Can't find variable: require
+问题（常见度3星，排查耗时5星）：Can't find variable: require
 
-解决：https://github.com/facebook/react-native/issues/3379
+解决：https://github.com/facebook/react-native/issues/21048#issuecomment-479836224
 
+https://github.com/facebook/react-native/issues/3379
 
-问题（常见度4星）：react-native No bundle URL present
-
-解决：https://blog.csdn.net/c_kite/article/details/79215023
-
-
-问题：mergeFast.js文件找不到
-
-解决：https://github.com/facebook/react-native/blob/0.55-stable/Libraries/Utilities/mergeFast.js
-
-0.56已经删掉了这个文件，部分三方库如react-native-text-gradient需要升级
+大部分情况是babel的缓存导致的，用react-native start --reset-cache可以解决。如果缓存还在，并且导致所有其他项目都不能运行，尝试删掉babel配置文件进行编译会报错，就能触发缓存清除的机制，再把babel配置文件放回来就能正常运行。
 
 
 问题：.overrides is not allowed in preset options
@@ -84,6 +76,18 @@ PropTypes必须要用static声明，否则报错
 解决：https://stackoverflow.com/questions/51668553/babel-preset-react-native-and-higher-order-components
 
 和babel版本有关
+
+
+问题（常见度4星）：react-native No bundle URL present
+
+解决：https://blog.csdn.net/c_kite/article/details/79215023
+
+
+问题（常见度2星，排查耗时4星）：mergeFast.js文件找不到
+
+解决：https://github.com/facebook/react-native/blob/0.55-stable/Libraries/Utilities/mergeFast.js
+
+0.56已经删掉了这个文件，部分三方库如react-native-text-gradient需要升级
 
 
 问题（常见度4星）：Module `crypto` does not exist in the Haste module map
