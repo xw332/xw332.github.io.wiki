@@ -2,7 +2,7 @@
 
 初步清理：watchman watch-del-all && rm -rf $TMPDIR/react-native-packager-cache-* && rm -rf $TMPDIR/metro-bundler-cache-* && rm -rf $TMPDIR/haste-map-react-native-packager-*
 
-深度清理：rm -rf $TMPDIR/react-* && npm cache clean --force && npm start -- -- reset-cache
+深度清理：rm -rf $TMPDIR/react-* && npm cache clean --force && react-native start --reset-cache
 
 最后尝试：重启终端/重启模拟器/重启Xcode/重启电脑
 
