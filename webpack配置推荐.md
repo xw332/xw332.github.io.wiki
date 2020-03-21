@@ -32,6 +32,8 @@ tree-shaking
 
 * [webpack4.x 代码分割code spliting和代码懒加载](https://blog.csdn.net/hbiao68/article/details/104129802)
 
+* [react-router4.x 按需加载的实现方式](https://www.jianshu.com/p/791aca4d4d79)
+
 * [包加载优化：Tree Shaking](https://www.cnblogs.com/wzcsqaws/p/11571945.html)
 
 * [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
