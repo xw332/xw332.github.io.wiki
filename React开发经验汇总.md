@@ -7,4 +7,4 @@
 
 * [React Native开发经验汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native开发经验汇总)
 
-* [React Native错误收集汇总(https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
+* [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
