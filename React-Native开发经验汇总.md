@@ -196,6 +196,17 @@ https://www.jianshu.com/p/3dec6d391169
 https://www.v2ex.com/t/397902
 
 
+#### React-Navigation
+
+https://reactnavigation.org/docs/getting-started/
+
+https://zhuanlan.zhihu.com/p/92367417
+
+https://www.cnblogs.com/maopixin/p/10034763.html
+
+https://blog.csdn.net/zhizhuodewo6/article/details/91038273
+
+
 #### echarts图表组件
 
 https://www.npmjs.com/package/react-native-secharts
