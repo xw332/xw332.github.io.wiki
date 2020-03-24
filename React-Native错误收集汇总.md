@@ -47,19 +47,7 @@ https://blog.csdn.net/lizhijian21/article/details/101367768
 
 解决：https://github.com/facebook/react-native/issues/20588
 
-和babel配置有关
-
-
-问题：PropTypes.number 报错
-
-解决：https://www.jianshu.com/p/73bb6f75ed31
-
-PropTypes必须要用static声明，否则报错
-
-
-问题：Unexpected trailing comma after rest element
-
-解决：https://www.jianshu.com/p/49718bbebc7b
+和babel配置有关，比如@babel/plugin-transform-flow-strip-types或@babel/plugin-proposal-class-properties
 
 
 问题（常见度3星，排查耗时5星）：Can't find variable: require
@@ -80,6 +68,18 @@ https://github.com/facebook/react-native/issues/3379
 和babel版本有关
 
 
+问题：PropTypes.number 报错
+
+解决：https://www.jianshu.com/p/73bb6f75ed31
+
+PropTypes必须要用static声明，否则报错
+
+
+问题：Unexpected trailing comma after rest element
+
+解决：https://www.jianshu.com/p/49718bbebc7b
+
+
 问题（常见度4星）：react-native No bundle URL present
 
 解决：https://blog.csdn.net/c_kite/article/details/79215023
@@ -96,7 +96,7 @@ https://github.com/facebook/react-native/issues/3379
 
 解决：https://www.jianshu.com/p/dee734041a90
 
-使用react-native-crypto代替
+使用react-native-crypto或crypto-js代替
 
 
 问题：undefined is not an object (evaluating 'RNRandomBytes.seed'
