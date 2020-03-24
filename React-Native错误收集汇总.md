@@ -68,7 +68,9 @@ PropTypes必须要用static声明，否则报错
 
 https://github.com/facebook/react-native/issues/3379
 
-大部分情况是babel的缓存导致的，用react-native start --reset-cache可以解决。如果缓存还在，并且导致所有其他项目都不能运行，尝试删掉babel配置文件进行编译会报错，就能触发缓存清除的机制，再把babel配置文件放回来就能正常运行。
+大部分情况是babel配置导致的，目前测试下来，@babel/plugin-transform-runtime不能和module:metro-react-native-babel-preset一起使用。
+
+还有一种情况是缓存导致的，用react-native start --reset-cache可以解决。如果缓存还在，并且导致所有其他项目都不能运行，尝试删掉babel配置文件进行编译然后报错，能触发缓存清除的机制，再把babel配置文件放回来尝试正常运行。
 
 
 问题：.overrides is not allowed in preset options
