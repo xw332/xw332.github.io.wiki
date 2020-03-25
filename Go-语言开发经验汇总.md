@@ -1,6 +1,8 @@
-### Go 语言环境搭建
+### golang 环境搭建
 
 * [Go 语言环境安装](https://www.runoob.com/go/go-environment.html)
+
+查看全部环境变量值：go env
 
 
 ### gomobile相关
@@ -8,3 +10,47 @@
 * [gomobile的使用-用go语言编写移动端sdk和app开发](https://blog.csdn.net/u012491783/article/details/79721098)
 
 * [GoMobile: Library development for IOS/Android](https://medium.com/@LogPacker/gomobile-library-development-for-ios-android-8711e76817d8)
+
+* [Android sdk 下载](http://down.tech.sina.com.cn/page/45703.html)
+
+* [Android ndk 下载](https://developer.android.google.cn/ndk/downloads/)
+
+* [gomobile 下载](https://github.com/golang/mobile)
+
+* [golang gomobile 环境配置总结](https://studygolang.com/articles/26994)
+
+go env -w GO111MODULE=auto
+
+go get golang.org/x/mobile/cmd/gobind
+
+go get golang.org/x/mobile/cmd/gomobile
+
+/Users/xxxxx/go/bin 下需要有gomobile和gobind的文件
+
+
+### golang 编译
+
+在src下建项目文件夹，然后运行命令
+
+sudo gomobile bind -target=android hello
+
+sudo gomobile bind -target=ios hello
+
+编译好的文件会在/Users/xxxxx/go/bin
+
+可能的错误，“无法打开clang，因为无法验证开发者”，需要在安全性与隐私中，设置“App Store和被认可的开发人员”
+
+* [macOS Catalina 解决阻止程序运行“macOS无法验证此App不包含恶意软件”](https://www.mobibrw.com/2019/20766)
+
+* [Catalina升级后，由于新的安全性，无法使用旧的NDK](https://stackoom.com/question/3x02z/Catalina%E5%8D%87%E7%BA%A7%E5%90%8E-%E7%94%B1%E4%BA%8E%E6%96%B0%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7-%E6%97%A0%E6%B3%95%E4%BD%BF%E7%94%A8%E6%97%A7%E7%9A%84NDK-android-ndk-r-c)
+
+* [出现permission denied解决办法](https://blog.csdn.net/u011978079/article/details/89784971)
+
+
+### golang 测试
+
+* [golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
+
+go test -run=TestSwitchMnemonicToChinese
+
+go test .
