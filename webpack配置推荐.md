@@ -40,6 +40,8 @@ tree-shaking
 
 * [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
 
+* [lodash-webpack-plugin](https://www.npmjs.com/package/babel-preset-react-optimize)
+
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
 
 * [HappyPack多个进程处理loader](https://blog.csdn.net/hbiao68/article/details/104289428)
