@@ -1,3 +1,8 @@
+### Go 语言环境搭建
+
+* [Go 语言环境安装](https://www.runoob.com/go/go-environment.html)
+
+
 ### gomobile相关
 
 * [gomobile的使用-用go语言编写移动端sdk和app开发](https://blog.csdn.net/u012491783/article/details/79721098)
