@@ -3,7 +3,9 @@
 * [接口的本地代理配置](https://www.npmjs.com/package/http-proxy-middleware)
 * [webpack react 配置入门](https://blog.csdn.net/hbiao68/article/details/104163719)
 * [React应用在产品环境下的性能优化](http://www.reactpeixun.com/reactganhuo/2017-06-05/304.html)
+
 * [babel-react-optimize](https://github.com/jamiebuilds/babel-react-optimize)
+* [lodash-webpack-plugin](https://www.npmjs.com/package/babel-preset-react-optimize)
 
 * [React Native开发经验汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native开发经验汇总)
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
