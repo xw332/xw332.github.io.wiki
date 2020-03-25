@@ -36,6 +36,8 @@ tree-shaking
 
 * [包加载优化：Tree Shaking](https://www.cnblogs.com/wzcsqaws/p/11571945.html)
 
+* [从构建进程间缓存设计 谈 Webpack5 优化和工作原理](https://zhuanlan.zhihu.com/p/110995118)
+
 * [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
 
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
