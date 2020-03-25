@@ -1,3 +1,15 @@
+### git 工具使用经验
+
+* [为GitLab帐号添加SSH keys并连接GitLab](https://blog.csdn.net/xyzchenxiaolin/article/details/51852333)
+
+* [SourceTree使用](https://blog.csdn.net/cai_iac/article/details/52279462)
+
+* [git可视化工具—GitKraken](https://www.jianshu.com/p/a6b4761e34e5)
+
+* [GitKraken使用教程-基础部分](https://www.cnblogs.com/brifuture/p/8823253.html)
+
+### git hook配置推荐
+
 * [ESLint + Prettier + husky + lint-staged 规范统一前端代码风格](https://www.cnblogs.com/jserhub/p/11924289.html)
 * [使用husky、lint-staged、prettier、eslint保持团队代码一致](https://www.imqianduan.com/tool/171.html)
 * [pre-commit对提交代码检查](https://www.jianshu.com/p/de90ffbd53e9)
