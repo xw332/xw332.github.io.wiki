@@ -98,6 +98,8 @@ PropTypes必须要用static声明，否则报错
 
 使用react-native-crypto或crypto-js代替
 
+如果是其他依赖包，可以再单独安装一次来运行
+
 
 问题：undefined is not an object (evaluating 'RNRandomBytes.seed'
 
