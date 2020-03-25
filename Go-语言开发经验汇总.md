@@ -1,25 +1,32 @@
-### golang 环境搭建
+### golang 开发环境搭建
 
 * [Go 语言环境安装](https://www.runoob.com/go/go-environment.html)
 
 查看全部环境变量值：go env
 
 
-### gomobile相关
-
-* [gomobile的使用-用go语言编写移动端sdk和app开发](https://blog.csdn.net/u012491783/article/details/79721098)
-
-* [GoMobile: Library development for IOS/Android](https://medium.com/@LogPacker/gomobile-library-development-for-ios-android-8711e76817d8)
+### Android 开发环境搭建
 
 * [Android sdk 下载](http://down.tech.sina.com.cn/page/45703.html)
 
 * [Android ndk 下载](https://developer.android.google.cn/ndk/downloads/)
 
+配置全局环境变量，然后用命令 ndk-which gcc 测试，如果正常执行就是 ndk 配置成功了
+
+
+### gomobile 开发环境搭建
+
+* [gomobile的使用-用go语言编写移动端sdk和app开发](https://blog.csdn.net/u012491783/article/details/79721098)
+
+* [GoMobile: Library development for IOS/Android](https://medium.com/@LogPacker/gomobile-library-development-for-ios-android-8711e76817d8)
+
 * [gomobile 下载](https://github.com/golang/mobile)
 
-* [golang gomobile 环境配置总结](https://studygolang.com/articles/26994)
+* [gomobile 环境配置总结](https://studygolang.com/articles/26994)
 
 go env -w GO111MODULE=auto
+
+下面的依赖，可能需要FQ
 
 go get golang.org/x/mobile/cmd/gobind
 
