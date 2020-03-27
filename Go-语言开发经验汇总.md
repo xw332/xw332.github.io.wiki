@@ -15,7 +15,7 @@ https://blog.csdn.net/weixin_30436891/article/details/95664229
 
 * [golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
 
-go test -run=TestSwitchMnemonicToChinese
+go test -run=TestMain
 
 go test .
 
