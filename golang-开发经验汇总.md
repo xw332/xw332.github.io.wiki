@@ -43,6 +43,8 @@ go env -w GO111MODULE=auto
 
 下面的依赖，可能需要FQ
 
+export https_proxy=http://localhost:1087
+
 go get golang.org/x/mobile/cmd/gobind
 
 go get golang.org/x/mobile/cmd/gomobile
