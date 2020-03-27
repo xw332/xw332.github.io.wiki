@@ -1,19 +1,23 @@
-### golang 开发环境搭建
+### Golang 开发环境搭建
 
-* [Go 语言环境安装](https://www.runoob.com/go/go-environment.html)
+* [Golang 环境安装](https://www.runoob.com/go/go-environment.html)
 
 查看全部环境变量值：go env
 
-golang 自动下载所有依赖包
+Golang 自动下载所有依赖包
 
 https://www.cnblogs.com/landv/p/10948227.html
 
 https://blog.csdn.net/weixin_30436891/article/details/95664229
 
+禁止Golang 编译时报错
 
-### golang 测试
+https://www.liangzl.com/get-article-detail-127928.html
 
-* [golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
+
+### Golang 测试
+
+* [Golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
 
 go test -run=TestMain
 
