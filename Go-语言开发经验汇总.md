@@ -54,9 +54,9 @@ go get golang.org/x/mobile/cmd/gomobile
 
 在src下建项目文件夹，然后运行命令
 
-sudo gomobile bind -target=android hello
+gomobile bind -target=android hello
 
-sudo gomobile bind -target=ios hello
+gomobile bind -target=ios hello
 
 编译好的文件会在/Users/xxxxx/go/bin
 
