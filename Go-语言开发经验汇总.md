@@ -4,6 +4,21 @@
 
 查看全部环境变量值：go env
 
+golang 自动下载所有依赖包
+
+https://www.cnblogs.com/landv/p/10948227.html
+
+https://blog.csdn.net/weixin_30436891/article/details/95664229
+
+
+### golang 测试
+
+* [golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
+
+go test -run=TestSwitchMnemonicToChinese
+
+go test .
+
 
 ### Android 开发环境搭建
 
@@ -35,7 +50,7 @@ go get golang.org/x/mobile/cmd/gomobile
 /Users/xxxxx/go/bin 下需要有gomobile和gobind的文件
 
 
-### golang 编译
+### gomobile 编译
 
 在src下建项目文件夹，然后运行命令
 
@@ -54,10 +69,10 @@ sudo gomobile bind -target=ios hello
 * [出现permission denied解决办法](https://blog.csdn.net/u011978079/article/details/89784971)
 
 
-### golang 测试
+加密数字货币的签名与验签
 
-* [golang 测试命令](https://blog.csdn.net/ets9p21x/article/details/84189337)
+* [EOS.IO Go API library](https://github.com/eoscanada/eos-go)
 
-go test -run=TestSwitchMnemonicToChinese
+* [ETH与EOS地址转换与生成器](https://github.com/zerochl/chain-address)
 
-go test .
+* [ETH与EOS签名与验签方法](https://blocks.xinghai.party/article-31-1.html)
