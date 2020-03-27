@@ -58,13 +58,13 @@ go get golang.org/x/mobile/cmd/gomobile
 
 ### gomobile 编译
 
-在src下建项目文件夹，然后运行命令
+在$gopath的src下建项目文件夹，然后进bin运行命令
 
 gomobile bind -target=android hello
 
 gomobile bind -target=ios hello
 
-编译好的文件会在/Users/xxxxx/go/bin
+编译好的文件就在当前文件夹，有framework、jar、aar
 
 可能的错误，“无法打开clang，因为无法验证开发者”，需要在安全性与隐私中，设置“App Store和被认可的开发人员”
 
