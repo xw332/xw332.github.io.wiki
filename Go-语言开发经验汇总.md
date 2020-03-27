@@ -69,7 +69,7 @@ sudo gomobile bind -target=ios hello
 * [出现permission denied解决办法](https://blog.csdn.net/u011978079/article/details/89784971)
 
 
-加密数字货币的签名与验签
+### 加密数字货币的签名与验签
 
 * [EOS.IO Go API library](https://github.com/eoscanada/eos-go)
 
