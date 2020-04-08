@@ -1,5 +1,7 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
+### IOS开发相关
+
 #### Xcode build慢的几个解决方案
 
 https://blog.csdn.net/zhaoxy_thu/article/details/30073485
@@ -10,6 +12,12 @@ https://www.jianshu.com/p/c805949c2d33
 #### Xcode清理硬盘空间
 
 https://www.jianshu.com/p/bfa10b5c4234
+
+### Android开发相关
+
+AndroidX升级踩坑
+
+https://www.jianshu.com/p/499e645ad148
 
 
 #### 手动下载RN依赖的第三方库，解决下载卡住的问题
@@ -251,4 +259,3 @@ https://blog.csdn.net/eroswang/article/details/8302191
 https://blog.csdn.net/lqlqlq007/article/details/79940017
 
 https://blog.csdn.net/u012107143/article/details/100734720
-
