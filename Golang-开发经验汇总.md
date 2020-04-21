@@ -82,3 +82,10 @@ gomobile bind -target=ios hello
 * [ETH与EOS地址转换与生成器](https://github.com/zerochl/chain-address)
 
 * [ETH与EOS签名与验签方法](https://blocks.xinghai.party/article-31-1.html)
+
+
+### 开源项目
+
+简单易用的 Go 语言跨平台图形界面库
+
+https://mp.weixin.qq.com/s/tIeH9Sc7qPdLNYEk_IrRJg
