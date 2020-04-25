@@ -1,7 +1,7 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
 ## 常用三方依赖组件
-
+```
 @stomp/stompjs
 axios
 mockjs
@@ -61,6 +61,7 @@ redux-logger
 redux-thunk
 rn-viewpager
 uuid
+```
 
 ### IOS开发相关
 
