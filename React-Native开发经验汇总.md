@@ -1,5 +1,67 @@
 * [React Native错误收集汇总](https://github.com/xw332/xw332.github.io/wiki/React-Native错误收集汇总)
 
+## 常用三方依赖组件
+
+@stomp/stompjs
+axios
+mockjs
+moment
+prop-types
+query-string
+react-native-autogrow-textinput
+react-native-camera
+react-native-code-push
+react-native-contacts
+react-native-device-info
+react-native-fast-image
+react-native-i18n
+react-native-image-picker
+react-native-image-resizer
+react-native-image-zoom-viewer
+react-native-keyboard-aware-scroll-view
+react-native-keyboard-manager
+react-native-linear-gradient
+react-native-modal
+react-native-modal-popover
+react-native-nested-scroll-view
+react-native-orientation
+react-native-permissions
+react-native-pinch
+react-native-qrcode-svg
+react-native-render-html
+react-native-rk-pull-to-refresh
+react-native-root-toast
+react-native-screenshot-notifier
+react-native-screenshot-observer
+react-native-scrollable-tab-view
+react-native-share
+react-native-slider
+react-native-snap-carousel
+react-native-splash-screen
+react-native-spring-scrollview
+react-native-step-indicator
+react-native-storage
+react-native-sync-localstorage
+react-native-svg
+react-native-swipe-list-view
+react-native-swiper
+react-native-tab-view
+react-native-table-component
+react-native-text-gradient
+react-native-update
+react-native-vector-icons
+react-native-vertical-view-pager
+react-native-view-shot
+react-native-webview
+react-native-webview-invoke
+react-navigation
+react-redux
+redux
+redux-logger
+redux-thunk
+rn-viewpager
+uuid
+
 ### IOS开发相关
 
 #### Xcode build慢的几个解决方案
