@@ -246,6 +246,11 @@ https://bugly.qq.com/docs/user-guide/instruction-manual-android/?v=2020011418113
 https://blog.csdn.net/mjzhang1993/article/details/82692674
 
 
+#### react native 关于FlatList滚动事件的坑
+
+https://www.jianshu.com/p/9d61e9ab2ad6
+
+
 参考链接：
 
 https://www.cnblogs.com/jkr666666/p/10559898.html
