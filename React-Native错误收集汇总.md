@@ -170,7 +170,12 @@ UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的
 解决：https://blog.csdn.net/xjh093/article/details/93477302
 
 
-问题：
+问题：安卓react-native-view-shot在 RN 0.56/0.57 的 ScrollView 下截图黑屏
+
+解决：https://github.com/gre/react-native-view-shot/issues/179
+
+
+问题：安卓react-native-render-html在 RN 0.57 的 ScrollView 下滚动冲突
 
 解决：
 
