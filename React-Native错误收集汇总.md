@@ -187,6 +187,11 @@ UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的
 RN捕获的异常不显示具体内容，和stacktrace-parser的新版更新有关，回退到0.1.4
 
 
+问题：两个scrollviews之间有很多空间，因为换行
+
+解决：https://cloud.tencent.com/developer/ask/213245
+
+
 
 扩展链接：
 
