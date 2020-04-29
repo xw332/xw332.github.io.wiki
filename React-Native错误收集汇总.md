@@ -175,9 +175,16 @@ UIManager.getViewManagerConfig在0.58之后加入，一些组件在0.58之前的
 解决：https://github.com/gre/react-native-view-shot/issues/179
 
 
-问题：安卓react-native-render-html在 RN 0.57 的 ScrollView 下滚动冲突
+问题：安卓react-native-render-html在 RN 0.57 的 ScrollView 下滚动冲突，概率出现反向滚动
 
 解决：
+
+
+问题：com.facebook.react.bridge.NoSuchKeyException: lineNumber
+
+解决：https://github.com/facebook/react-native/issues/24382
+
+RN捕获的异常不显示具体内容，和stacktrace-parser的新版更新有关，回退到0.1.4
 
 
 
