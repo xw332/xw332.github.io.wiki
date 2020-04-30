@@ -192,6 +192,11 @@ RN捕获的异常不显示具体内容，和stacktrace-parser的新版更新有�
 解决：https://cloud.tencent.com/developer/ask/213245
 
 
+问题：npm install报错类似于npm WARN tar ENOENT: no such file or directory, open '***\node_modules\.staging\***
+
+解决：https://www.cnblogs.com/eyelly/p/npm_error_staging.html
+
+
 
 扩展链接：
 
