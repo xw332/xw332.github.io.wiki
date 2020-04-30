@@ -89,3 +89,11 @@ gomobile bind -target=ios hello
 简单易用的 Go 语言跨平台图形界面库
 
 https://mp.weixin.qq.com/s/tIeH9Sc7qPdLNYEk_IrRJg
+
+一款简洁高性能的 go-Web 开发框架
+
+https://mp.weixin.qq.com/s/Mo2S5BxPOGYrUyr_sj0B-g
+
+一款基于 Git 的分布式 Bug 管理工具
+
+https://mp.weixin.qq.com/s/s5tUgf6wQ4fPTE-bMOkdtQ
