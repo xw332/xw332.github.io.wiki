@@ -95,4 +95,6 @@ https://mp.weixin.qq.com/s/wL9gUOmQLGuH2sIw7OYd1w
 
 https://github.com/xw332/xw332.github.io/wiki/前端开发工具箱
 
+https://mp.weixin.qq.com/s/RWVIFYLtO0PkoIV3Tq5rYQ
+
 https://github.com/saysmy/vscode-settings
