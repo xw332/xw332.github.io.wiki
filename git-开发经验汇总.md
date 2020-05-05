@@ -1,4 +1,5 @@
 ### git 基础知识
+* [Git 命令动画演示，一看就懂](https://mp.weixin.qq.com/s/GiN7Lp-ghF43J1KxkDnmfw)
 * [十分钟了解 git 那些“不常用”命令](https://mp.weixin.qq.com/s/eCWYmuHaiG0TgWqKT6xs0Q)
 
 ### git 工具使用经验
