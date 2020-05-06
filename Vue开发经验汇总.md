@@ -6,6 +6,10 @@ Vue预渲染插件prerender-spa-plugin使用全记录
 
 https://github.com/masterkong/blog/issues/14
 
+Vue SSR 即时编译技术
+
+https://mp.weixin.qq.com/s/9iteSyuUohg93QSF0y_RSg
+
 基于Vue的无渲染的富文本编辑器——tiptap
 
 https://mp.weixin.qq.com/s/wiI73iMjSypYQ-zMOGu0lw
