@@ -97,3 +97,8 @@ https://mp.weixin.qq.com/s/Mo2S5BxPOGYrUyr_sj0B-g
 一款基于 Git 的分布式 Bug 管理工具
 
 https://mp.weixin.qq.com/s/s5tUgf6wQ4fPTE-bMOkdtQ
+
+云原生用户认证和管理系统，弹性伸缩架构真香
+
+https://mp.weixin.qq.com/s/WCfyvo9gHhEpQHo4RJFdXg
+
