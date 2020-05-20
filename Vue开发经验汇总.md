@@ -10,6 +10,10 @@ Vue SSR 即时编译技术
 
 https://mp.weixin.qq.com/s/9iteSyuUohg93QSF0y_RSg
 
+Vuex 的五个核心概念及使用详情
+
+https://mp.weixin.qq.com/s/5du95KqRpc8nConQexqkIQ
+
 vuex刷新保存状态、登录状态保存
 
 https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
