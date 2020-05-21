@@ -2,6 +2,10 @@
 
 * [webpack配置推荐](https://github.com/xw332/xw332.github.io/wiki/webpack配置推荐)
 
+Vue3中 router 带来了哪些变化
+
+https://mp.weixin.qq.com/s/f08jjZ3OEwCYGo41RMYGgA
+
 Vue预渲染插件prerender-spa-plugin使用全记录
 
 https://github.com/masterkong/blog/issues/14
