@@ -1,10 +1,12 @@
 ### git 基础知识
 * [Git 命令动画演示，一看就懂](https://mp.weixin.qq.com/s/GiN7Lp-ghF43J1KxkDnmfw)
 * [十分钟了解 git 那些“不常用”命令](https://mp.weixin.qq.com/s/eCWYmuHaiG0TgWqKT6xs0Q)
+* [一文讲透 Git 底层数据结构和原理](https://mp.weixin.qq.com/s/l5JU9e6_HrS_-ixiBIrqsA)
 
 ### git 工具使用经验
 * [为GitLab帐号添加SSH keys并连接GitLab](https://blog.csdn.net/xyzchenxiaolin/article/details/51852333)
 * [SourceTree使用](https://blog.csdn.net/cai_iac/article/details/52279462)
+* [Prettier Playground，解决你写代码时，最大的痛点](https://mp.weixin.qq.com/s/-U71NMs411Znwhe0o490EA)
 * [git可视化工具—GitKraken](https://www.jianshu.com/p/a6b4761e34e5)
 * [GitKraken使用教程-基础部分](https://www.cnblogs.com/brifuture/p/8823253.html)
 
