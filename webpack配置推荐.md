@@ -60,15 +60,11 @@ tree-shaking
 
 * [webpack学习之路——各种错误报告](https://blog.csdn.net/ferrysoul/article/details/81632407)
 
-* [babel-preset-env使用指南](https://www.cnblogs.com/chyingp/p/understanding-babel-preset-env.html)
-
 * [babel-polyfill @babel-runtime @babel-runtime-corejs2关系](https://blog.csdn.net/hbiao68/article/details/104100731)
 
 * [@babel/preset-env 与@babel/plugin-transform-runtime 使用及场景区别](https://www.jianshu.com/p/ed24b0ba8792)
 
 * [webpack4.x eslint配置](https://blog.csdn.net/hbiao68/article/details/104070149)
-
-* [Webpack-IE低版本兼容指南](https://www.cnblogs.com/godghdai/p/7657716.html)
 
 * [browserslist 目标浏览器配置表](https://juejin.im/post/5c1b6e50e51d45745728e878)
 
