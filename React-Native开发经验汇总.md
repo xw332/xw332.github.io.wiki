@@ -125,6 +125,12 @@ import './mockjs-rnfix';
 import Mock from 'mockjs';
 ```
 
+
+#### React Native 性能优化指南
+
+https://zhuanlan.zhihu.com/p/101919597
+
+
 #### React Native webview
 
 ##### 移动 H5 首屏秒开优化方案探讨
