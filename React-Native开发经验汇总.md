@@ -19,10 +19,6 @@ AndroidX升级踩坑
 
 https://www.jianshu.com/p/499e645ad148
 
-react-native 不定宽高网络图片解决方案
-
-https://linxiaoru.github.io/2017/08/28/react-native-%E4%B8%8D%E5%AE%9A%E5%AE%BD%E9%AB%98%E7%BD%91%E7%BB%9C%E5%9B%BE%E7%89%87%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/
-
 
 #### 手动下载RN依赖的第三方库，解决下载卡住的问题
 
@@ -243,6 +239,15 @@ https://blog.csdn.net/zzqwxx/article/details/80856738
 #### bugly - 腾讯异常统计平台接入
 
 https://bugly.qq.com/docs/user-guide/instruction-manual-android/?v=20200114181137
+
+
+#### React-Native两个图片展示问题
+
+https://axiu.me/coding/react-native-two-issues-about-image/
+
+#### react-native 不定宽高网络图片解决方案
+
+https://linxiaoru.github.io/2017/08/28/react-native-%E4%B8%8D%E5%AE%9A%E5%AE%BD%E9%AB%98%E7%BD%91%E7%BB%9C%E5%9B%BE%E7%89%87%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88/
 
 
 #### Flow 在 react 项目中基本使用
