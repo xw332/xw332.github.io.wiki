@@ -24,6 +24,10 @@ vuex刷新保存状态、登录状态保存
 
 https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
 
+vue 图片裁剪插件 - vue-img-cutter
+
+https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
+
 基于Vue的无渲染的富文本编辑器——tiptap
 
 https://mp.weixin.qq.com/s/wiI73iMjSypYQ-zMOGu0lw
