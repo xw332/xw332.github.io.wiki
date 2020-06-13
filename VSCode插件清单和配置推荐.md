@@ -18,6 +18,8 @@
 
 https://mp.weixin.qq.com/s/wL9gUOmQLGuH2sIw7OYd1w
 
+https://mp.weixin.qq.com/s/02s5ZWLdJsThhQBpCT3A0w
+
 // 我的编辑器配置
 ```js
 // setting.json
