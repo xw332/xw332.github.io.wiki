@@ -70,6 +70,7 @@ tree-shaking
 
 * [百度统计：浏览器市场份额](https://tongji.baidu.com/research/site)
 
+* [Webpack 插件开发如此简单](https://mp.weixin.qq.com/s/3jc5ljVJbgKth1E71ckWKQ)
 
 遗留问题：
 
