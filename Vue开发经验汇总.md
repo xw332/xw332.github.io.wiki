@@ -24,6 +24,10 @@ Vuex 的五个核心概念及使用详情
 
 https://mp.weixin.qq.com/s/5du95KqRpc8nConQexqkIQ
 
+2年vue项目实战经验汇总
+
+https://mp.weixin.qq.com/s/nl9KphRpfJQRRjaKPbki5Q
+
 vuex刷新保存状态、登录状态保存
 
 https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
@@ -35,6 +39,10 @@ https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
 基于Vue的无渲染的富文本编辑器——tiptap
 
 https://mp.weixin.qq.com/s/wiI73iMjSypYQ-zMOGu0lw
+
+VuePress如何搭建个人网站
+
+https://mp.weixin.qq.com/s/mPYWNc83lHdZbObCSwZtFw
 
 58道 Vue常见面试题集锦，自测 Vue 掌握程度
 
