@@ -4,6 +4,8 @@
 
 * [webpack配置推荐](https://github.com/xw332/xw332.github.io/wiki/webpack配置推荐)
 
+* [Vue 项目性能优化指南](https://mp.weixin.qq.com/s/Q7YPgruUsJX_IQATAysQDA)
+
 Vue3中 router 带来了哪些变化
 
 https://mp.weixin.qq.com/s/f08jjZ3OEwCYGo41RMYGgA
