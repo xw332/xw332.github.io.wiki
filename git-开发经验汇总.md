@@ -2,6 +2,7 @@
 * [Git 命令动画演示，一看就懂](https://mp.weixin.qq.com/s/GiN7Lp-ghF43J1KxkDnmfw)
 * [十分钟了解 git 那些“不常用”命令](https://mp.weixin.qq.com/s/eCWYmuHaiG0TgWqKT6xs0Q)
 * [一文讲透 Git 底层数据结构和原理](https://mp.weixin.qq.com/s/l5JU9e6_HrS_-ixiBIrqsA)
+* [Git 使用心得 & 常见问题整理](https://juejin.im/post/5ee649ff51882542ea2b5108)
 
 ### git 工具使用经验
 * [为GitLab帐号添加SSH keys并连接GitLab](https://blog.csdn.net/xyzchenxiaolin/article/details/51852333)
