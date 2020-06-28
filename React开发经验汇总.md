@@ -1,6 +1,7 @@
 * [用TypeScript编写React的最佳实践](https://mp.weixin.qq.com/s/1f6AHAaNs2nEichvRLyrSg)
 * [webpack react 配置入门](https://blog.csdn.net/hbiao68/article/details/104163719)
 * [React应用在产品环境下的性能优化](http://www.reactpeixun.com/reactganhuo/2017-06-05/304.html)
+* [这可能是最通俗的 React Fiber](https://mp.weixin.qq.com/s/Xab2Bu9yMPk6I5eeIedxjg)
 * [React引入CSS Module：react-css-modules](https://www.npmjs.com/package/react-css-modules)
 * [使用 React Hooks 实现仿石墨的图片预览插件](https://juejin.im/post/5e9bf299f265da47ee3f6c31)
 * [react-boilerplate：一个简单灵活的React脚手架](https://www.jianshu.com/p/d54fd9010fc4)
