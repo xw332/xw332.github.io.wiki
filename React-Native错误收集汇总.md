@@ -197,6 +197,11 @@ RN捕获的异常不显示具体内容，和stacktrace-parser的新版更新有�
 解决：https://www.cnblogs.com/eyelly/p/npm_error_staging.html
 
 
+问题：在部分手机上Text尾部显示不全，例如Pixel、魅族等手机
+
+解决：https://www.jianshu.com/p/30fd302d028a
+
+
 
 扩展链接：
 
