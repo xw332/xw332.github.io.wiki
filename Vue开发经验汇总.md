@@ -34,6 +34,10 @@ vuex刷新保存状态、登录状态保存
 
 https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
 
+使用stylelint规范vue项目
+
+https://mp.weixin.qq.com/s/4bSgtVcleuImYwHmZ0nA9g
+
 vue 图片裁剪插件 - vue-img-cutter
 
 https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
