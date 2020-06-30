@@ -38,6 +38,10 @@ https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
 
 https://mp.weixin.qq.com/s/4bSgtVcleuImYwHmZ0nA9g
 
+基于 Vue 丝滑般拖拽排序组件Vue-Slicksort
+
+https://mp.weixin.qq.com/s/rBr9LjvpAOeH5kCDyw6x2w
+
 vue 图片裁剪插件 - vue-img-cutter
 
 https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
