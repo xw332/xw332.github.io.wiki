@@ -38,6 +38,10 @@ https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
 
 https://mp.weixin.qq.com/s/4bSgtVcleuImYwHmZ0nA9g
 
+10个Vue开发技巧
+
+https://mp.weixin.qq.com/s/UdQypL7WBBy8pLSXE0d4jA
+
 基于 Vue 丝滑般拖拽排序组件Vue-Slicksort
 
 https://mp.weixin.qq.com/s/rBr9LjvpAOeH5kCDyw6x2w
@@ -49,6 +53,10 @@ https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
 基于Vue的无渲染的富文本编辑器——tiptap
 
 https://mp.weixin.qq.com/s/wiI73iMjSypYQ-zMOGu0lw
+
+9 个优秀的 VUE 开源项目
+
+https://mp.weixin.qq.com/s/VlbSnXovcv-eaG-P1DpDfA
 
 VuePress如何搭建个人网站
 
