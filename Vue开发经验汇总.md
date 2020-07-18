@@ -54,6 +54,10 @@ https://mp.weixin.qq.com/s/DgVpmysw29iwVwpMWKJhCQ
 
 https://mp.weixin.qq.com/s/wiI73iMjSypYQ-zMOGu0lw
 
+前端代码+后端API，值得一学的Vue高仿音乐播放器实战项目
+
+https://mp.weixin.qq.com/s/8DYYEWKv2EmWs2KWee1hMQ
+
 9 个优秀的 VUE 开源项目
 
 https://mp.weixin.qq.com/s/VlbSnXovcv-eaG-P1DpDfA
