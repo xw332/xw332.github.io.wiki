@@ -38,6 +38,10 @@ https://mp.weixin.qq.com/s/C7VWSG10Clvpogns9J_e2w
 
 https://mp.weixin.qq.com/s/4bSgtVcleuImYwHmZ0nA9g
 
+完全理解Vue的渲染watcher、computed和user watcher
+
+https://mp.weixin.qq.com/s/7r6J8sOi2zh9AemZWrqllw
+
 10个Vue开发技巧
 
 https://mp.weixin.qq.com/s/UdQypL7WBBy8pLSXE0d4jA
