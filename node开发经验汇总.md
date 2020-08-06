@@ -43,3 +43,11 @@ https://www.cnblogs.com/chris-oil/p/6518633.html
 MAC升级nodejs遇到的bug
 
 https://blog.csdn.net/dreamer2020/article/details/104398688
+
+使用pkg打包Node.js应用
+
+http://jingsam.github.io/2018/03/02/pkg.html
+
+应用pkg打包node项目
+
+https://www.jianshu.com/p/d62b79619b81
