@@ -94,6 +94,10 @@ https://mp.weixin.qq.com/s/tIeH9Sc7qPdLNYEk_IrRJg
 
 https://mp.weixin.qq.com/s/Mo2S5BxPOGYrUyr_sj0B-g
 
+Go语言Gin框架的优秀应用案例，开源Web项目骨架了解一下
+
+https://mp.weixin.qq.com/s/n4-tqz0iIebnRSqQBEtCig
+
 一款基于 Git 的分布式 Bug 管理工具
 
 https://mp.weixin.qq.com/s/s5tUgf6wQ4fPTE-bMOkdtQ
