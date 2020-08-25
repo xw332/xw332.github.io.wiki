@@ -266,6 +266,15 @@ https://blog.csdn.net/mjzhang1993/article/details/82692674
 https://www.jianshu.com/p/9d61e9ab2ad6
 
 
+#### React Native 调用 Web3（1.x） 的正确姿势
+
+https://www.cnblogs.com/qiyecao/p/9689223.html
+
+#### 如何解决web3.js与React Native冲突
+
+https://www.jianshu.com/p/20ef79b8af14
+
+
 参考链接：
 
 https://www.cnblogs.com/jkr666666/p/10559898.html
