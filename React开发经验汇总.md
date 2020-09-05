@@ -21,3 +21,11 @@ https://mp.weixin.qq.com/s/NiqnnaY0BcyfQyGKlb7-MQ
 深度学习React高阶组件
 
 https://mp.weixin.qq.com/s/8Xw0tVgj_B1EVrLgTuxAYw
+
+React 父子组件相互调用方法
+
+https://www.cnblogs.com/art-poet/p/13269408.html
+
+https://www.jianshu.com/p/2bf67fe2ff46
+
+https://www.jianshu.com/p/debee5e45d0a
