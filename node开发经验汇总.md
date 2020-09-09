@@ -56,6 +56,10 @@ http://jingsam.github.io/2018/03/02/pkg.html
 
 https://www.jianshu.com/p/d62b79619b81
 
+axios：https请求代理
+
+https://www.it-swarm.dev/zh/node.js/axios%EF%BC%9Ahttps%E8%AF%B7%E6%B1%82%E4%BB%A3%E7%90%86/830963275/
+
 命令行走代理的便捷方式
 
 https://juejin.im/post/6844904070788956174
