@@ -55,3 +55,11 @@ http://jingsam.github.io/2018/03/02/pkg.html
 应用pkg打包node项目
 
 https://www.jianshu.com/p/d62b79619b81
+
+命令行走代理的便捷方式
+
+https://juejin.im/post/6844904070788956174
+
+解决 mac （windows）终端上代理的难题
+
+https://www.zybuluo.com/yiranphp/note/611721
