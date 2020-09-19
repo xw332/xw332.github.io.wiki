@@ -73,3 +73,7 @@ https://mp.weixin.qq.com/s/mPYWNc83lHdZbObCSwZtFw
 58道 Vue常见面试题集锦，自测 Vue 掌握程度
 
 https://zhuanlan.zhihu.com/p/92407628
+
+Vue 3.0和webpack5如期而至
+
+https://mp.weixin.qq.com/s/5HKpe6Z-PUQaEwfg2C375w
