@@ -74,6 +74,14 @@ https://mp.weixin.qq.com/s/mPYWNc83lHdZbObCSwZtFw
 
 https://zhuanlan.zhihu.com/p/92407628
 
+写给 vue2.0 开发者的 vue3.0 教程
+
+https://zhuanlan.zhihu.com/p/143027733
+
 Vue 3.0和webpack5如期而至
 
 https://mp.weixin.qq.com/s/5HKpe6Z-PUQaEwfg2C375w
+
+Vue3开源组件库，今天“它们”来了
+
+https://mp.weixin.qq.com/s/8QPOhLt3TnyHmVyFBehnsw
