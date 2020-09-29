@@ -89,3 +89,7 @@ https://mp.weixin.qq.com/s/5HKpe6Z-PUQaEwfg2C375w
 Vue3开源组件库，今天“它们”来了
 
 https://mp.weixin.qq.com/s/8QPOhLt3TnyHmVyFBehnsw
+
+基于prerender-spa-plugin的Vue.js预渲染实践
+
+https://mp.weixin.qq.com/s/J--wTedcjybPw5kbM1JrmQ
