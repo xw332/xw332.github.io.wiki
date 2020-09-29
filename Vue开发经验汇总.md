@@ -14,6 +14,10 @@ https://mp.weixin.qq.com/s/WCfHdXCTnM71UT9K3LaiVA
 
 https://zhuanlan.zhihu.com/p/143027733
 
+一篇文章上手Vue3中新增的API
+
+https://mp.weixin.qq.com/s/tAAUS8FpTzaqwGmrGppe6w
+
 Vue3中 router 带来了哪些变化
 
 https://mp.weixin.qq.com/s/f08jjZ3OEwCYGo41RMYGgA
