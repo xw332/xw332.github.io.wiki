@@ -6,6 +6,14 @@
 
 * [Vue 项目性能优化指南](https://mp.weixin.qq.com/s/Q7YPgruUsJX_IQATAysQDA)
 
+一篇干货，轻松上手Vue.js 3.0
+
+https://mp.weixin.qq.com/s/WCfHdXCTnM71UT9K3LaiVA
+
+写给 vue2.0 开发者的 vue3.0 教程
+
+https://zhuanlan.zhihu.com/p/143027733
+
 Vue3中 router 带来了哪些变化
 
 https://mp.weixin.qq.com/s/f08jjZ3OEwCYGo41RMYGgA
@@ -73,10 +81,6 @@ https://mp.weixin.qq.com/s/mPYWNc83lHdZbObCSwZtFw
 58道 Vue常见面试题集锦，自测 Vue 掌握程度
 
 https://zhuanlan.zhihu.com/p/92407628
-
-写给 vue2.0 开发者的 vue3.0 教程
-
-https://zhuanlan.zhihu.com/p/143027733
 
 Vue 3.0和webpack5如期而至
 
