@@ -98,6 +98,10 @@ https://mp.weixin.qq.com/s/8QPOhLt3TnyHmVyFBehnsw
 
 https://mp.weixin.qq.com/s/Rm-VYcn6RtN-yPZcPaNykQ
 
+Vue中Axios的封装和API接口的管理
+
+https://mp.weixin.qq.com/s/Kj1PGSBlxBLGheghTALr_g
+
 基于prerender-spa-plugin的Vue.js预渲染实践
 
 https://mp.weixin.qq.com/s/J--wTedcjybPw5kbM1JrmQ
