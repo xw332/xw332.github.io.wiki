@@ -32,6 +32,10 @@ https://www.cnblogs.com/jaxu/p/11649131.html
 
 https://www.npmjs.com/package/react-native-get-random-values
 
+Node.js操作redis示例及常用命令汇总
+
+https://blog.csdn.net/feng_idea/article/details/73342952
+
 node使用redis
 
 https://www.w3cways.com/2364.html
