@@ -7,6 +7,9 @@
 * [react-boilerplate：一个简单灵活的React脚手架](https://www.jianshu.com/p/d54fd9010fc4)
 * [接口的本地代理配置](https://www.npmjs.com/package/http-proxy-middleware)
 
+* [react-onclickoutside-npm](https://www.npmjs.com/package/react-onclickoutside)
+* [react-copy-to-clipboard-npm](https://www.npmjs.com/package/react-copy-to-clipboard)
+
 * [babel-react-optimize](https://github.com/jamiebuilds/babel-react-optimize)
 * [lodash-webpack-plugin](https://www.npmjs.com/package/babel-preset-react-optimize)
 
