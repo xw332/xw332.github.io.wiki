@@ -10,6 +10,7 @@
 * [Prettier Playground，解决你写代码时，最大的痛点](https://mp.weixin.qq.com/s/-U71NMs411Znwhe0o490EA)
 * [git可视化工具—GitKraken](https://www.jianshu.com/p/a6b4761e34e5)
 * [GitKraken使用教程-基础部分](https://www.cnblogs.com/brifuture/p/8823253.html)
+* [巧用 git rebase 合并多个 commit](https://www.cnblogs.com/yxhblogs/p/10527271.html)
 
 ### git hook配置推荐
 * [ESLint + Prettier + husky + lint-staged 规范统一前端代码风格](https://www.cnblogs.com/jserhub/p/11924289.html)
