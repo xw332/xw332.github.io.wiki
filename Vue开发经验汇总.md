@@ -109,3 +109,7 @@ https://mp.weixin.qq.com/s/Kj1PGSBlxBLGheghTALr_g
 基于prerender-spa-plugin的Vue.js预渲染实践
 
 https://mp.weixin.qq.com/s/J--wTedcjybPw5kbM1JrmQ
+
+极为细致的Vue的Diff流程详解——以流程图表达
+
+https://mp.weixin.qq.com/s/TjBcF6Q5jDpVcsiK_rhbnQ
