@@ -14,6 +14,10 @@ https://mp.weixin.qq.com/s/WCfHdXCTnM71UT9K3LaiVA
 
 https://zhuanlan.zhihu.com/p/143027733
 
+Vue3 实战笔记 | 快速入门
+
+https://mp.weixin.qq.com/s/SCC8eK86S3SRworXWahGHg
+
 一篇文章上手Vue3中新增的API
 
 https://mp.weixin.qq.com/s/tAAUS8FpTzaqwGmrGppe6w
