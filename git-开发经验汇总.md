@@ -17,4 +17,5 @@
 * [使用husky、lint-staged、prettier、eslint保持团队代码一致](https://www.imqianduan.com/tool/171.html)
 * [pre-commit对提交代码检查](https://www.jianshu.com/p/de90ffbd53e9)
 * [Git 提交的正确姿势：Commit message](https://www.cnblogs.com/daysme/p/7722474.html)
+* [高效团队的gitlab flow最佳实践](https://mp.weixin.qq.com/s/Du-ZbdNYvarMDaiUmLBr9w)
 * [git进阶之.gitignore 和 .gitmodules](https://www.cnblogs.com/muyangshaonian/p/10581347.html)
