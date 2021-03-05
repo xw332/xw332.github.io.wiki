@@ -40,6 +40,8 @@ tree-shaking
 
 * [webpack之前端性能优化的实现分享](https://blog.csdn.net/snsHL9db69ccu1aIKl9r/article/details/103826005)
 
+* [如何有效提升webpack编译速度(从50S 到 7S）](https://mp.weixin.qq.com/s/ub5THbfRekXq39oE4hsFvw)
+
 * [lodash-webpack-plugin](https://www.npmjs.com/package/babel-preset-react-optimize)
 
 * [令webpack的构建加快十倍、DllPlugin的用法](https://blog.csdn.net/technofiend/article/details/52850596)
