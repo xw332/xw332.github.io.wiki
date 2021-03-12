@@ -6,6 +6,7 @@
 
 * [npm 发布组件（插件）](https://blog.csdn.net/hbiao68/article/details/104111641)
 
+
 #### npm install 下载很慢的解决办法
 
 * [npm包源管理工具：cgr](https://segmentfault.com/a/1190000018927382)
@@ -45,3 +46,8 @@ npm包已经废弃了
 https://www.npmjs.com/package/crypto
 
 https://github.com/tradle/rn-nodeify
+
+
+与项目相关的 NPM 知识总结
+
+https://mp.weixin.qq.com/s/3MqbsxKTn3jB-1Xs6vXRug
