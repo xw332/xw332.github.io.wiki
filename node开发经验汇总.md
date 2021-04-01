@@ -71,3 +71,10 @@ https://juejin.im/post/6844904070788956174
 解决 mac （windows）终端上代理的难题
 
 https://www.zybuluo.com/yiranphp/note/611721
+
+
+### 常见问题
+
+1、directory-import-is-not-supported-resolving-es-modules
+
+直接引用index.js文件
