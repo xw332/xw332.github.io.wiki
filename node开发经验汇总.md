@@ -77,4 +77,6 @@ https://www.zybuluo.com/yiranphp/note/611721
 
 1、directory-import-is-not-supported-resolving-es-modules
 
+https://stackoverflow.com/questions/64453859/directory-import-is-not-supported-resolving-es-modules-with-node-js
+
 直接引用index.js文件
