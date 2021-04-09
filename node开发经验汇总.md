@@ -80,3 +80,7 @@ https://www.zybuluo.com/yiranphp/note/611721
 https://stackoverflow.com/questions/64453859/directory-import-is-not-supported-resolving-es-modules-with-node-js
 
 直接引用index.js文件
+
+2、NO XCODE OR CLT VERSION DETECTED
+
+https://www.freesion.com/article/50971405607/
