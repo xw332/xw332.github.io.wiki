@@ -2,11 +2,11 @@
 
 * [npm的基本用法学习](https://blog.csdn.net/hbiao68/article/details/104111534)
 
+* [你不一定知道的npm那些知识](https://mp.weixin.qq.com/s/UMSswnw_ESWwBh9RFOGcow)
+
 * [npm 依赖包版本号~和^的区别](https://blog.csdn.net/zdhanunity/article/details/94590014)
 
 * [npm 发布组件（插件）](https://blog.csdn.net/hbiao68/article/details/104111641)
-
-* [你不一定知道的npm那些知识](https://mp.weixin.qq.com/s/UMSswnw_ESWwBh9RFOGcow)
 
 
 #### npm install 下载很慢的解决办法
