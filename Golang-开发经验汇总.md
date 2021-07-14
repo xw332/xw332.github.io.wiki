@@ -2,6 +2,8 @@
 
 * [Golang 环境安装](https://www.runoob.com/go/go-environment.html)
 
+* [Go语言入门分享](https://mp.weixin.qq.com/s/ojCbksSAOEhuSJOT1udiEQ)
+
 查看全部环境变量值：go env
 
 Golang 自动下载所有依赖包
